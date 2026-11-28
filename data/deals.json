@@ -1,13 +1,22 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-11-28T19:30:33.421811Z",
+  "updatedAt": "2026-11-28T20:30:29.036187Z",
   "items": [
     {
+      "id": "986347",
+      "title": "Joseph Joseph Helix Potato Ricer $22.45 (RRP $54.95) +Delivery ($0 Prime/$59 Spend) @ Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/986347",
+      "published": "2026-11-28T20:21:33Z",
+      "merchant": "Amazon AU",
+      "category": "Home & Garden",
+      "description": "Not an ATL but a decent discount on a well reviewed potato ricer. Good for those planning to make mash in the upcoming holiday period! Features: Unique twisting action makes ricing …"
+    },
+    {
       "id": "986346",
-      "title": "Zamberlan 960 Guide GTX RR WL Hiking Boots – Mens – Dark Brown $199 (Delivered) @SEC",
+      "title": "Zamberlan 960 Guide GTX RR WL Hiking Boots – Mens – Dark Brown $199 @ SEC",
       "url": "https://www.ozbargain.com.au/node/986346",
       "published": "2026-11-28T19:07:26Z",
-      "merchant": "",
+      "merchant": "SEC",
       "category": "Home & Garden",
       "description": "Hi all we hope you love this one, it’s not for everyone but I don’t think you’ll find anywhere even close to this price Specs & Features Upper in nubuck with Hydrobloc waterproof …"
     },
@@ -31,10 +40,10 @@
     },
     {
       "id": "986342",
-      "title": "$450 Amazon Eero 7 Dual Band Mesh Wi-Fi Router 3-Pack @ Bunnings No String Attached",
+      "title": "Amazon Eero 7 Dual Band Mesh Wi-Fi Router 3-Pack $450 + Delivery ($0 C&C/In-Store) @ Bunnings",
       "url": "https://www.ozbargain.com.au/node/986342",
       "published": "2026-11-28T14:42:52Z",
-      "merchant": "Bunnings No String Attached",
+      "merchant": "Bunnings",
       "category": "Internet",
       "description": "For real no one posted yet? Bunnings is selling this particular model and package for $450. $7.99 standard shipping if you are not with their membership. Doesn’t look like a Black Friday deal or …"
     },
@@ -121,7 +130,7 @@
     },
     {
       "id": "986321",
-      "title": "Mistral 2-in-1 Slushie & Soft Serve Ice Cream Machine - White, Blue, Cream $98 + Delivery ($0 C&C/ in-Store) @ Bunnings",
+      "title": "Mistral 2-in-1 Slushie & Soft Serve Ice Cream Machine $98 (Was $139) + Delivery ($0 C&C/In-Store) @ Bunnings",
       "url": "https://www.ozbargain.com.au/node/986321",
       "published": "2026-11-28T11:32:53Z",
       "merchant": "Bunnings",
@@ -157,10 +166,10 @@
     },
     {
       "id": "986311",
-      "title": "HP OmniDesk Desktop AMD 7 8700G, 1x16GB DDR5, 512GB SSD $719.20 Delivered @ hp eBay",
+      "title": "HP OmniDesk Desktop Ryzen 7 8700G, 1x16GB DDR5, 512GB SSD $719.20 Delivered @ HP eBay",
       "url": "https://www.ozbargain.com.au/node/986311",
       "published": "2026-11-28T10:16:04Z",
-      "merchant": "hp eBay",
+      "merchant": "HP eBay",
       "category": "Computing",
       "description": "AMD Ryzen 7 8700G (up to 5.1 GHz max boost clock, AMD Ryzen AI (16 NPU TOPS) Motherboard: AMD B650 1 x 16 GB 5200mts DDR5 Memory (2 DIMM slots total) 512 GB PCIe Gen4 NVMe M.2 SSD Cloud …"
     },
