@@ -1,13 +1,103 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-11-29T18:00:43.403383Z",
+  "updatedAt": "2026-11-29T21:29:21.573930Z",
   "items": [
     {
+      "id": "986497",
+      "title": "Gigabyte Radeon RX 7600 Gaming OC 8GB Video Card",
+      "url": "https://www.ozbargain.com.au/node/986497",
+      "published": "2026-11-29T21:20:40Z",
+      "merchant": "",
+      "category": "Computing",
+      "description": "Older budget-end card, but best price performance in the current market."
+    },
+    {
+      "id": "986495",
+      "title": "TERRAMASTER D4-320 External Hard Drive Enclosure - 4bay USB 3.2 … $263.99 (RRP $329.99) Delivered @ Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/986495",
+      "published": "2026-11-29T20:46:06Z",
+      "merchant": "Amazon AU",
+      "category": "Electrical & Electronics",
+      "description": "Features: High-Speed Data Transmission: The D4-320 hard drive enclosure utilizes the USB 3.2 Gen2 protocol, achieving high-speed data transmission of up to 10Gbps. When equipped with four …"
+    },
+    {
+      "id": "986494",
+      "title": "Valvoline Restore & Protect 5W-30 Engine Oil 6 Litre $59.99 (RRP $79.99) Delivered @ Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/986494",
+      "published": "2026-11-29T20:35:11Z",
+      "merchant": "Amazon AU",
+      "category": "Automotive",
+      "description": "Features: A premium full synthetic engine oil removing up to 99 percent of deposits with continuous use Dissolve, remove and defend against performance-killing deposits beyond industry …"
+    },
+    {
+      "id": "986493",
+      "title": "Eufy E18 Robot Lawn Mower $1679.95 ($1669.95 with FREE MEMBERSHIP, RRP $2999)",
+      "url": "https://www.ozbargain.com.au/node/986493",
+      "published": "2026-11-29T20:26:36Z",
+      "merchant": "",
+      "category": "Electrical & Electronics",
+      "description": "Ok - this I was not expecting. The top model is cheaper than the E15 model and is rated for up to 1200 square meters! No free robot vacuum sadly … but I’ll happily take the discount on this."
+    },
+    {
+      "id": "986492",
+      "title": "Join Optus NBN & Stay Connected for 90 Days, Get $300 Cashback (New Optus Customers) @ ShopBack AU",
+      "url": "https://www.ozbargain.com.au/node/986492",
+      "published": "2026-11-29T20:00:34Z",
+      "merchant": "ShopBack AU",
+      "category": "Internet",
+      "description": "Upsize to $300 cashback for just today. Possibly the highest to date. Exclusions You won't get Cashback on: Orders completed via chat is not eligible for cashback Tablet +Data SIM Purchases …"
+    },
+    {
+      "id": "986491",
+      "title": "Samsung Galaxy Tab A11+ 128GB/6GB Wi-Fi $239 via Price Check Button) + Delivery ($0 C&C) @ The Good Guys",
+      "url": "https://www.ozbargain.com.au/node/986491",
+      "published": "2026-11-29T19:54:20Z",
+      "merchant": "The Good Guys",
+      "category": "Electrical & Electronics",
+      "description": "Features: Work, create, or play seamlessly with powerful performance, Wifi or 5G connectivity, smooth visuals, and lasting battery. Save everything that matters with 128GB of built-in storage, …"
+    },
+    {
+      "id": "986489",
+      "title": "Hisense 2.5kW Reverse Cycle Split System $569, Hisense 58\" 4K Hi-QLED TV $552 (Using Price Check + Code) @ The Good Guys",
+      "url": "https://www.ozbargain.com.au/node/986489",
+      "published": "2026-11-29T19:38:19Z",
+      "merchant": "The Good Guys",
+      "category": "Electrical & Electronics",
+      "description": "Few deals using the CYBER26 Code, use the price check button first to add to cart then use the code :) Hisense 2.5kw Reverse Cycle Split System $569 Hisense 58\" 4K Hi-Qled TV $552"
+    },
+    {
+      "id": "986488",
+      "title": "Deebot T90 Omni Robot Vacuum and Mop + Accessories Kit + 1L Cleaning Solution $669 Delivered @ Ecovacs",
+      "url": "https://www.ozbargain.com.au/node/986488",
+      "published": "2026-11-29T19:14:02Z",
+      "merchant": "Ecovacs",
+      "category": "Home & Garden",
+      "description": "Last day of Black Friday offer at Ecovacs, and spotted the T90 OMNI for a decent price (thanks to the original T80 post https://www.ozbargain.com.au/node/986237) T90 OMNI looks to have the same …"
+    },
+    {
+      "id": "986487",
+      "title": "Lenovo Legion Pro 27Q-10 27\" QHD OLED Gaming Monitor $429 + Delivery ($0 C&C/In-Store) @ The Good Guys",
+      "url": "https://www.ozbargain.com.au/node/986487",
+      "published": "2026-11-29T19:08:14Z",
+      "merchant": "The Good Guys",
+      "category": "Computing",
+      "description": "Probably the cheapest 3rd gen QD-OLED you can find. Click PAYLESS at bottom right -> Yes - what's your best price? Should bring it down to $489 then use CYBER26 at check out. Or $424.15 at …"
+    },
+    {
+      "id": "986486",
+      "title": "Quilton 3-Ply Toilet Tissue 48 Rolls $22.65 ($20.38 Subscribe & Save) + Delivery ($0 with Prime/ $59 Spend) @ Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/986486",
+      "published": "2026-11-29T19:00:51Z",
+      "merchant": "Amazon AU",
+      "category": "Home & Garden",
+      "description": "Surprised no one has posted this yet. Equal ATL according to Camels. Features: Silky smooth and gentle embossed 3 PLY tissue that loves your bum Manufactured using FSC certified forest …"
+    },
+    {
       "id": "986484",
-      "title": "Haier 7kg Heat Pump Dryer $561 @ The Good Guys (Includes $60 off Cyber Monday)",
+      "title": "Haier 7kg Heat Pump Dryer $561 + Delivery ($0 C&C/In-Store) @ The Good Guys",
       "url": "https://www.ozbargain.com.au/node/986484",
       "published": "2026-11-29T15:59:25Z",
-      "merchant": "The Good Guys (Includes $60 off Cyber Monday)",
+      "merchant": "The Good Guys",
       "category": "Electrical & Electronics",
       "description": "Have been looking for a heat pump dryer for a while and this seems to be ATL for a Haier Heat Pump Dryer. Also incorporates a reversing drum which is handy. Currently on Clearance $694 > Price …"
     },
@@ -22,10 +112,10 @@
     },
     {
       "id": "986482",
-      "title": "Inkbird INT-12E-BW Wireless Meat Thermometer $76.99 @eBay",
+      "title": "Inkbird INT-12E-BW Wireless Meat Thermometer $76.99 (Was $109.99) Delivered @ Inkbird eBay",
       "url": "https://www.ozbargain.com.au/node/986482",
       "published": "2026-11-29T15:10:30Z",
-      "merchant": "",
+      "merchant": "Inkbird eBay",
       "category": "Electrical & Electronics",
       "description": "Was checking out some deals on the INT-12-BW when I found out there's a newer INT-12E-BW which can be had for even cheaper! This eBay listing by Inkbird AU is currently $76.99 (30% off …"
     },
@@ -40,10 +130,10 @@
     },
     {
       "id": "986478",
-      "title": "Optus 350GB 365 Day Prepaid SIM $225 (Was $395) + $90 ShopBack Cashback@ Optus",
+      "title": "Optus 350GB 365 Day Prepaid SIM $225 (Was $395) + $90 ShopBack Cashback @ Optus",
       "url": "https://www.ozbargain.com.au/node/986478",
       "published": "2026-11-29T14:23:53Z",
-      "merchant": "",
+      "merchant": "Optus",
       "category": "Mobile",
       "description": "Usual terms apply: Needs to be activated with 28 days of purchase Need to be the same plan for 90 days More Upsized Cashback available on Shopback Also NBN home internet upsize cashback $300"
     },
@@ -103,7 +193,7 @@
     },
     {
       "id": "986468",
-      "title": "Samsung Galaxy Fit3 $69 + Del (0$ to Metro/OnePass/C&C/in-Store) @ Kmart",
+      "title": "Samsung Galaxy Fit3 $69 + Delivery ($0 to Metro/OnePass/C&C/in-Store) @ Kmart",
       "url": "https://www.ozbargain.com.au/node/986468",
       "published": "2026-11-29T12:57:03Z",
       "merchant": "Kmart",
@@ -148,7 +238,7 @@
     },
     {
       "id": "986460",
-      "title": "DeWalt DW735-XE 13\" Planer Thicknesser $786 (Was $1,049) + Free 18V Vacuum, 5Ah Battery & Charger @ Sydney Tools / Bunnings",
+      "title": "DeWALT DW735-XE 13\" Planer Thicknesser $786 (Was $1,049) + Free 18V Vacuum, 5Ah Battery & Charger @ Sydney Tools / Bunnings",
       "url": "https://www.ozbargain.com.au/node/986460",
       "published": "2026-11-29T11:17:05Z",
       "merchant": "Sydney Tools / Bunnings",
