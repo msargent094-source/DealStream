@@ -1,10 +1,91 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-11-29T05:24:57.839557Z",
+  "updatedAt": "2026-11-29T07:24:25.565083Z",
   "items": [
     {
+      "id": "986425",
+      "title": "Team T-Force Delta RGB 16GB (2x8gb) 5200MHz Cl40 DDR5 $269 Delivered @ Scorptec",
+      "url": "https://www.ozbargain.com.au/node/986425",
+      "published": "2026-11-29T07:01:48Z",
+      "merchant": "Scorptec",
+      "category": "Computing",
+      "description": "See this deal for ddr5 , for current market , i think this is quite good price , first time posting ."
+    },
+    {
+      "id": "986424",
+      "title": "LG 85 Inch QNED70B AI Mini LED 4K Smart TV 85QNED70BSA $1,399.99 delivered @ Costco Wholesale",
+      "url": "https://www.ozbargain.com.au/node/986424",
+      "published": "2026-11-29T06:39:09Z",
+      "merchant": "Costco Wholesale",
+      "category": "Electrical & Electronics",
+      "description": "Pretty good price on this TV. I bought it from The Good Guys for $1557 delivered couple of weeks ago and it seems pretty good. Screen Size 85 Inch Screen Type Direct LED …"
+    },
+    {
+      "id": "986423",
+      "title": "[VIC] $29 off Bill, every 29th of each month (No Min. Spend) @Horu Horu Yakiniku Izakaya",
+      "url": "https://www.ozbargain.com.au/node/986423",
+      "published": "2026-11-29T06:32:16Z",
+      "merchant": "",
+      "category": "Dining & Takeaway",
+      "description": "Small Japanese BBQ grill near the CBD with wagyu, beef and vegetable options. $29 off bill, no min. spend. Booking is required. https://inline.app/booking/horuhoru"
+    },
+    {
+      "id": "986422",
+      "title": "Cold Pressed Protein Bars by Fibre Boost 60g (Box of 12) $37.13 + Delivery [$0 with $150 order] @ Cost Price Supplements",
+      "url": "https://www.ozbargain.com.au/node/986422",
+      "published": "2026-11-29T06:29:25Z",
+      "merchant": "Cost Price Supplements",
+      "category": "Other",
+      "description": "These are typically ~$50 per box depending on where you purchase. They are pretty decent in terms of macros, texture, and ingredients. Using the BF code gets it down to $3.09 per bar. Only a subset …"
+    },
+    {
+      "id": "986420",
+      "title": "Tapo T310 Temperature and Humidity Sensor, App $19 (RRP $34) +Delivery ($0 Prime/$59 Spend) @ Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/986420",
+      "published": "2026-11-29T06:11:30Z",
+      "merchant": "Amazon AU",
+      "category": "Electrical & Electronics",
+      "description": "First the warning. This requires a hub to work properly. It works with the Tapo 500 I bought from the Telstra deal. We got one because our old wine fridge is getting unreliable and we wanted to …"
+    },
+    {
+      "id": "986419",
+      "title": "Kitchen Couture 12L Smoke Iq Colour Touch Air Fryer Black 12L $99 (Full Price $250) + Delivery (Free CC or over $120) @Spotlight",
+      "url": "https://www.ozbargain.com.au/node/986419",
+      "published": "2026-11-29T06:01:08Z",
+      "merchant": "",
+      "category": "Electrical & Electronics",
+      "description": "Decent price for a 12L air fryer, don't think anyone would ever pay $250 for it though! Get further 3.5% cashback via Shopback (my order tracked within an hour). Make sure you click from …"
+    },
+    {
+      "id": "986418",
+      "title": "Country Road: 18% Cashback (Uncapped) (+2% Apple Pay Bonus) @ ShopBack",
+      "url": "https://www.ozbargain.com.au/node/986418",
+      "published": "2026-11-29T06:00:10Z",
+      "merchant": "ShopBack",
+      "category": "Fashion & Apparel",
+      "description": "18% Cashback uncapped plus “30% off almost everything” Finished midnight. …plus possible 2% with Apple Pay and “eligible card” (but despite clicking the link I’m still not sure what that …"
+    },
+    {
+      "id": "986417",
+      "title": "Peak Design Micro Clutch L-Plate or I-Plate $19.49 + Delivery @ Peak Design",
+      "url": "https://www.ozbargain.com.au/node/986417",
+      "published": "2026-11-29T05:53:50Z",
+      "merchant": "Peak Design",
+      "category": "Electrical & Electronics",
+      "description": "Thanks to @oxutodtxtuoouxt for the title. This Micro Clutch camera hand strap is $13 cheaper now. Huge discount from RRP, and much cheaper than other retailers."
+    },
+    {
+      "id": "986415",
+      "title": "Gerni 3100 2030PSI 1800W High Pressure Washer $99 C&C/Delivered @ Bunnings",
+      "url": "https://www.ozbargain.com.au/node/986415",
+      "published": "2026-11-29T05:23:52Z",
+      "merchant": "Bunnings",
+      "category": "Home & Garden",
+      "description": "Equal best price since 2024 SPECIFICATIONS: VOLTAGE: 220-240V~50-60Hz POWER: 1800W MAX. PRESSURE: 14 Mpa MPa (2030 psi) RATED PRESSURE: 10 MPa (1450 psi) MAX. INLET PRESSURE: 1 MPa (145 psi) RATED …"
+    },
+    {
       "id": "986414",
-      "title": "Global Zeitaku 7-Piece Japanese Knife Block Set $319.00 (RRP: $1,059) Delivered @ Minimax",
+      "title": "Global Zeitaku 7-Piece Japanese Knife Block Set $319.00 (60% off) Free Metro Delivery or C&C @ Minimax",
       "url": "https://www.ozbargain.com.au/node/986414",
       "published": "2026-11-29T05:12:09Z",
       "merchant": "Minimax",
@@ -99,7 +180,7 @@
       "published": "2026-11-29T04:19:18Z",
       "merchant": "8 Networks",
       "category": "Internet",
-      "description": "Looks like a new Perth-based NBN company. Only on the lowest speed plan but very cheap if you are looking for an interim NBN plan. Was looking for something to get me through a couple of months …"
+      "description": "Looks like a new Perth-based NBN company. Only on the lowest speed plan but very cheap if you are looking for an interim NBN plan. Was looking for something to get me through a couple of months, …"
     },
     {
       "id": "986401",
@@ -148,7 +229,7 @@
     },
     {
       "id": "986394",
-      "title": "TP-Link Tapo P100 Smart Plug 4 Pack $40 in-Store @ Costco (Membership Required)",
+      "title": "TP-Link Tapo P100 Smart Plug 4 Pack $40 @ Costco (Membership Required)",
       "url": "https://www.ozbargain.com.au/node/986394",
       "published": "2026-11-29T03:31:36Z",
       "merchant": "Costco (Membership Required)",
