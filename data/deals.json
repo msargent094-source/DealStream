@@ -1,7 +1,43 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-02T03:26:21.864715Z",
+  "updatedAt": "2026-12-02T04:24:09.000348Z",
   "items": [
+    {
+      "id": "986993",
+      "title": "Sony 20-70mm F4 G Lens - Sony E Mount $942.92 ($200 Cashback via Sony) @ George’s Camera",
+      "url": "https://www.ozbargain.com.au/node/986993",
+      "published": "2026-12-02T04:17:56Z",
+      "merchant": "George’s Camera",
+      "category": "Electrical & Electronics",
+      "description": "Effectively $742 for one of the best carry around zooms in the e mount system"
+    },
+    {
+      "id": "986992",
+      "title": "Blue Yeti 90045510 USB Mic for Recording and Streaming on PC and… $118.96 (RRP $199.95) Delivered @ Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/986992",
+      "published": "2026-12-02T04:17:43Z",
+      "merchant": "Amazon AU",
+      "category": "Computing",
+      "description": "Looks like old stock via Amazon Germany, by today's standards not the latest tech or features (I think there have been a few revisions to this model - I am surprised there are still …"
+    },
+    {
+      "id": "986990",
+      "title": "Breville BES881NRE Barista Touch Impress (Noir Black Only) $1488 Delivered @ Amazon AU | + Delivery ($0 C&C) @ JB Hi-Fi",
+      "url": "https://www.ozbargain.com.au/node/986990",
+      "published": "2026-12-02T03:39:09Z",
+      "merchant": "JB Hi-Fi",
+      "category": "Electrical & Electronics",
+      "description": "Most likely price matching JB: https://www.jbhifi.com.au/products/breville-the-barista-touc… Taken from Amazon page: Features: Receive a 1kg free bag of fresh, specialty coffee beans …"
+    },
+    {
+      "id": "986988",
+      "title": "40% off Storewide: Portable EV Chargers from $179.40, Charge Cables from $137.40 + Free Delivery @ zuup",
+      "url": "https://www.ozbargain.com.au/node/986988",
+      "published": "2026-12-02T03:34:06Z",
+      "merchant": "zuup",
+      "category": "Automotive",
+      "description": "zuup have knocked 40% off everything on their site. No code needed, the prices are already marked down. Standard shipping is free Australia-wide. Portable chargers Charge Lite 2kW: $179.40 (was …"
+    },
     {
       "id": "986985",
       "title": "Adam Audio D3V 3.5″ Active Desktop Monitor System $399 + Delivery (Unless Elegible for Free Shipping) @ Modern Musician",
@@ -13,10 +49,10 @@
     },
     {
       "id": "986984",
-      "title": "57\" Odyssey Neo G95NC Curved Qled Duhd Gaming Monitor @ ​ $1,848.05 Delivered",
+      "title": "Samsung 57\" Odyssey Neo G95NC Curved QLED DUHD Gaming Monitor $1848.05 Delivered (With Trade-In & Pay with PayPal) @ Samsung",
       "url": "https://www.ozbargain.com.au/node/986984",
       "published": "2026-12-02T03:01:09Z",
-      "merchant": "​ $1,848.05 Delivered",
+      "merchant": "Samsung",
       "category": "Computing",
       "description": "You need to stack the code LS-MONNOV with the trade-up option (find a free monitor on FB if you need) and the Paypal payment for an extra $100 Google is impressed: Yes—$1,848.05 AUD delivered is …"
     },
@@ -247,10 +283,10 @@
     },
     {
       "id": "986940",
-      "title": "Kings 24Ah Lithium Portable Power Pack $129 ($0 C&C) @ 4wd Supa Centre",
+      "title": "Kings 24Ah Lithium Portable Power Pack $129 + Delivery ($0 C&C) @ 4WD Supa Centre",
       "url": "https://www.ozbargain.com.au/node/986940",
       "published": "2026-12-01T22:14:35Z",
-      "merchant": "4wd Supa Centre",
+      "merchant": "4WD Supa Centre",
       "category": "Automotive",
       "description": "Kings 24 ah battery pack with 12v socket and usb. I believe ATL was $99"
     },
