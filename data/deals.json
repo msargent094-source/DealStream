@@ -1,13 +1,103 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-07T07:31:59.385783Z",
+  "updatedAt": "2026-12-07T08:59:05.599046Z",
   "items": [
     {
+      "id": "987827",
+      "title": "[VIC] $99 Dental Check-up & Clean + Bitewing X-Ray Exam & Photos @ Sunbury Dental Group",
+      "url": "https://www.ozbargain.com.au/node/987827",
+      "published": "2026-12-07T08:37:32Z",
+      "merchant": "Sunbury Dental Group",
+      "category": "Health & Beauty",
+      "description": "📢 Book Direct & Save at Sunbury Dental Group! Our $99 Check-Up & Clean package includes: ✅ Comprehensive Dental Examination ✅ 2 Bitewing X-Rays ✅ Intraoral Photos ✅ Professional …"
+    },
+    {
+      "id": "987826",
+      "title": "[Mac] Free EyeRest Flow Lifetime License (Usually US$19, Covers 3 Macs) @ Eyerest Flow",
+      "url": "https://www.ozbargain.com.au/node/987826",
+      "published": "2026-12-07T08:35:15Z",
+      "merchant": "Eyerest Flow",
+      "category": "Computing",
+      "description": "I'm the developer of EyeRest Flow, a small Mac app I make here in Australia, and I'd love some honest feedback from OzBargainers, so here are free lifetime licenses. What it does: every 20 …"
+    },
+    {
+      "id": "987823",
+      "title": "[Windows]: Ashampoo Snap 17 - Free Giveaway (Limited Time)",
+      "url": "https://www.ozbargain.com.au/node/987823",
+      "published": "2026-12-07T08:19:35Z",
+      "merchant": "",
+      "category": "Computing",
+      "description": "Ashampoo Snap 17 is available for FREE for a limited time via SharewareOnSale! Capture anything on your screen, edit screenshots, add annotations, and create professional-looking images with …"
+    },
+    {
+      "id": "987822",
+      "title": "25% off Omnira Garage Guardian Air $134 + Delivery @ Omnira",
+      "url": "https://www.ozbargain.com.au/node/987822",
+      "published": "2026-12-07T08:16:40Z",
+      "merchant": "Omnira",
+      "category": "Electrical & Electronics",
+      "description": "Omnira Garage Guardian Air Smart Garage Door Controller + Security Alarm – 25% OFF @ Omnira Hello everyone! We are Omnira, a local company based in Melbourne. We’re currently running an …"
+    },
+    {
+      "id": "987821",
+      "title": "Jamie Oliver by Tefal Cooks Classic Induction Non-Stick Hard Anodised 5pc Set $379.98 (RRP $949.95) Delivered / C&C @ Myer",
+      "url": "https://www.ozbargain.com.au/node/987821",
+      "published": "2026-12-07T08:15:01Z",
+      "merchant": "Myer",
+      "category": "Home & Garden",
+      "description": "Whip up a storm in the kitchen with the Jamie Oliver by Tefal Cooks Classic Induction Non-Stick Hard Anodised 5pc Set! This incredible collection brings together Jamie Oliver's passion for …"
+    },
+    {
+      "id": "987820",
+      "title": "Olight 50% off Arkfeld Ultra $89.97 (RRP: $179.95), Prowess $108.47 (RRP: $216.95) Delivered @ Olight AU",
+      "url": "https://www.ozbargain.com.au/node/987820",
+      "published": "2026-12-07T08:07:34Z",
+      "merchant": "Olight AU",
+      "category": "Sports & Outdoors",
+      "description": "These two lights are heavily discounted with this coupon code right now. It looks like they're trying to clear stock (I'm not complaining). Arkfeld Ultra TLDR: A small, …"
+    },
+    {
+      "id": "987818",
+      "title": "Breville The Oracle Coffee Machine BES980BSS $1799 Delivered ($0 C&C at Limited Stores) @ Myer",
+      "url": "https://www.ozbargain.com.au/node/987818",
+      "published": "2026-12-07T08:06:12Z",
+      "merchant": "Myer",
+      "category": "Electrical & Electronics",
+      "description": "The Oracle has automatic grinding, dosing, tamping and milk texturing. You can extract espresso and texture milk simultaneously, enabling you to go from beans to latte in under a minute. Auto grind, …"
+    },
+    {
+      "id": "987817",
+      "title": "nbn 25/10 $40/M, 500/50 $60/M, 750/50 $70/M, 1000/100 $80/M for 4-Months, eero 7 $0 After 18-Months (New Customers) @ Arctel",
+      "url": "https://www.ozbargain.com.au/node/987817",
+      "published": "2026-12-07T07:54:54Z",
+      "merchant": "Arctel",
+      "category": "Internet",
+      "description": "THE 2026 END OF YEAR SALE IS ON! Hi OzB Community, Surprise, Black Friday has passed & our promotions are still live. As we run out 2026, we have a small window to promote some flash 4-month …"
+    },
+    {
+      "id": "987813",
+      "title": "AliExpress: 25% Cashback on Affiliated Products, 1% Cashback on Unaffiliated Products ($50 Cap Per Transaction) @ TopCashback AU",
+      "url": "https://www.ozbargain.com.au/node/987813",
+      "published": "2026-12-07T07:40:48Z",
+      "merchant": "TopCashback AU",
+      "category": "Other",
+      "description": "Upsized cashback to go alongside the latest AliExpress sale. Important: Your cart must be empty when you click through TopCashback. Add your products only after clicking through. This stacks with …"
+    },
+    {
+      "id": "987812",
+      "title": "$20 off $100+ Spend Online (Afterpay Checkout, First 3,250 Redemptions) @ rebel",
+      "url": "https://www.ozbargain.com.au/node/987812",
+      "published": "2026-12-07T07:38:24Z",
+      "merchant": "rebel",
+      "category": "Sports & Outdoors",
+      "description": "Get $20 off when you spend $100 or more online at rebel and pay via Afterpay using promo code RB20. How to redeem: 1. Add $100+ of eligible items to your cart on rebelsport.com.au (shipping counts …"
+    },
+    {
       "id": "987811",
-      "title": "Seagate BarraCuda 20TB 3.5\" Internal Hard Drive + $125 Prezzee gift card $849 ($0 C&C/$0 delivery w/account) @Centre Com",
+      "title": "Seagate BarraCuda 20TB 3.5\" Internal Hard Drive $849 ($125 Prezzee Gift Card via Redemption) Delivered/C&C/in-Store @ Centre Com",
       "url": "https://www.ozbargain.com.au/node/987811",
       "published": "2026-12-07T07:29:55Z",
-      "merchant": "",
+      "merchant": "Centre Com",
       "category": "Computing",
       "description": "Free shipping excludes WA, NT & remote areas. Prezzee card promotion (by Seagate) requirement for purchase is 2nd January, submission by 9th January: …"
     },
@@ -40,11 +130,11 @@
     },
     {
       "id": "987804",
-      "title": "[Free] 2027 Wildlife Digital Calendars (100 Available) + 50% off Storewide for a week @ a Wilder Eye",
+      "title": "Free 2027 Wildlife Digital Calendar: Australia, Africa or Brazil (100 Available) + 50% off Storewide for 1 Week @ A Wilder Eye",
       "url": "https://www.ozbargain.com.au/node/987804",
       "published": "2026-12-07T06:38:05Z",
-      "merchant": "a Wilder Eye",
-      "category": "Books & Magazines",
+      "merchant": "A Wilder Eye",
+      "category": "Home & Garden",
       "description": "Title: [FREE] 2027 Wildlife Digital Calendars – Australia, Africa & Brazil (First 100 Free) + 50% off All Digital Products @ A Wilder Eye Description: G'day OzBargainers! I'm an …"
     },
     {
@@ -63,7 +153,7 @@
       "published": "2026-12-07T06:32:31Z",
       "merchant": "Amazon AU",
       "category": "Computing",
-      "description": "$6.65 cheaper than Black Friday $133. It's $229 at Officeworks if you want to price beat to get it for $120.03. Discounted Amazon Gift Cards 10% off $50+ Spend in 1 Transaction on …"
+      "description": "$6.65 cheaper than Black Friday $133. It's $229 at Officeworks if you want to price beat to get it for $120.03. Also available: Logitech G305 Lightspeed Wireless Gaming Mouse, Black $39 - …"
     },
     {
       "id": "987800",
