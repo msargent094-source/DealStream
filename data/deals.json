@@ -1,19 +1,127 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-07T22:44:11.363934Z",
+  "updatedAt": "2026-12-08T00:32:30.444401Z",
   "items": [
     {
+      "id": "987886",
+      "title": "[NSW] 150 Free Chocolate Dipped Strawberries from 11am Wednesday (9/12) @ Top Juice MetCentre (Wynyard Tunnel, Sydney)",
+      "url": "https://www.ozbargain.com.au/node/987886",
+      "published": "2026-12-08T00:26:56Z",
+      "merchant": "Top Juice MetCentre (Wynyard Tunnel, Sydney)",
+      "category": "Dining & Takeaway",
+      "description": "We're giving away 150 FREE chocolate-dipped strawberries from Top Juice! Think juicy strawberries coated in delicious chocolate – a little indulgence to sweeten your working week. 📅 …"
+    },
+    {
+      "id": "987885",
+      "title": "BAYSIDE 2-Tier Outdoor Metal Plant Stand $20 (Was $60) + Delivery @ Furniture Star Direct",
+      "url": "https://www.ozbargain.com.au/node/987885",
+      "published": "2026-12-08T00:04:35Z",
+      "merchant": "Furniture Star Direct",
+      "category": "Home & Garden",
+      "description": "[Clearance] BAYSIDE 2-Tier Outdoor Metal Plant Stand $20 (Was $60) + Delivery @ Furniture Star Direct Grab a bargain with our warehouse clearance sale! Now only $20, reduced from $60 – save $40 …"
+    },
+    {
+      "id": "987884",
+      "title": "Eonon UX6 7\" 2DIN Headunit with Carplay Android Auto 6GB RAM + 64GB ROM $251.99 + Delivery ($0 to Select Areas) @ Eonon eBay",
+      "url": "https://www.ozbargain.com.au/node/987884",
+      "published": "2026-12-07T23:50:28Z",
+      "merchant": "Eonon eBay",
+      "category": "Automotive",
+      "description": "Previously popular Eonon UX6S2 combines Android 13, Qualcomm 6nm performance, a compact 7\" QLED touchscreen, Wireless Apple CarPlay & Android Auto, built-in 4G LTE and ROHM 48-band DSP in a …"
+    },
+    {
+      "id": "987883",
+      "title": "[NSW] 90 Free Hot Dogs from 10:30am Wednesday (9/12) @ Harrys Cafe De Wheels (Woolloomooloo)",
+      "url": "https://www.ozbargain.com.au/node/987883",
+      "published": "2026-12-07T23:35:35Z",
+      "merchant": "Harrys Cafe De Wheels (Woolloomooloo)",
+      "category": "Dining & Takeaway",
+      "description": "90th birthday. 90 FREE hot dogs! 🎂🌭 📅 Wednesday 9 December ⏰ From 10:30am, while stocks last 📍 Harry's Café de Wheels, Woolloomooloo"
+    },
+    {
+      "id": "987882",
+      "title": "$10 off Haul (Min Spend $20) + Delivery ($0 with 3+ Items) @ Amazon Haul",
+      "url": "https://www.ozbargain.com.au/node/987882",
+      "published": "2026-12-07T23:26:02Z",
+      "merchant": "Amazon Haul",
+      "category": "Other",
+      "description": "Amazon Haul current promotion. $10 off with $20 min spend. One-time code. Not sure when it will end Sleigh your Christmas shopping $10 off your Haul Min spend $20. Use one-time code HAUL10"
+    },
+    {
+      "id": "987880",
+      "title": "$30 off with $100 Minimum Online Order @ Mwave",
+      "url": "https://www.ozbargain.com.au/node/987880",
+      "published": "2026-12-07T23:12:54Z",
+      "merchant": "Mwave",
+      "category": "Computing",
+      "description": "Check you inbox. Just received this coupon \"This is a gift to you for the festive season, enjoy $30 off* your next online order. Simply spend $100 or more and apply your unique code below …"
+    },
+    {
+      "id": "987879",
+      "title": "10% off in Store through The Messina App + Free Recipes @ Gelato Messina",
+      "url": "https://www.ozbargain.com.au/node/987879",
+      "published": "2026-12-07T23:08:18Z",
+      "merchant": "Gelato Messina",
+      "category": "Dining & Takeaway",
+      "description": "Gelato Messina has shared four Christmas recipes that were created by chefs and social media creators using their Gelato flavours - a cherry gelato tart, a gelato cookie sandwich, a cendol pavlova …"
+    },
+    {
+      "id": "987878",
+      "title": "Free Shipping on orders @ YETI",
+      "url": "https://www.ozbargain.com.au/node/987878",
+      "published": "2026-12-07T23:07:31Z",
+      "merchant": "YETI",
+      "category": "Sports & Outdoors",
+      "description": "Never see any Yeti items discounted but free shipping for a couple of days suits me as I only need a cup which is below the usual free shipping threshold of $75"
+    },
+    {
+      "id": "987877",
+      "title": "[iOS] Three Routes: Running, Walking & Cycling Route Planner – Free Lifetime Pro ($0) @ Apple App Store",
+      "url": "https://www.ozbargain.com.au/node/987877",
+      "published": "2026-12-07T23:06:59Z",
+      "merchant": "Apple App Store",
+      "category": "Mobile",
+      "description": "I’m the developer of Three Routes. The app was shared here in November and I received some really useful feedback from the OzBargain community. I’ve since released versions 3.00, 3.01 and, …"
+    },
+    {
+      "id": "987876",
+      "title": "eufy Robot Vacuum E28 & Official Accessory Kit (Bundle) $264.96 (RRP $828) Delivered @ Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/987876",
+      "published": "2026-12-07T23:05:39Z",
+      "merchant": "Amazon AU",
+      "category": "Electrical & Electronics",
+      "description": "eufy Robot Vacuum E28 + Official Accessory Kit ATL Features: Autonomous Cleaning with Self-Washing Roller Mops and HydroJet System: Enjoy hands-free operation as the robot self-cleans the …"
+    },
+    {
+      "id": "987873",
+      "title": "12 Days of Deals - Day 7: up to 43% off, Hisense M2 Pro $1399.99 (Was $2199.99) @ Costco (Memb Req)",
+      "url": "https://www.ozbargain.com.au/node/987873",
+      "published": "2026-12-07T22:42:34Z",
+      "merchant": "Costco (Memb Req)",
+      "category": "Other",
+      "description": "Costco's 12 Days of Deals continues with Day 7, with savings of up to 43%. Product Was Now Save Discount Expiry Reolink Argus Eco Ultra + Solar Panel 2 Pack …"
+    },
+    {
+      "id": "987872",
+      "title": "[XSX, PS5] Resident Evil 4 XSX $28.63 (Sold Out) + Delivery ($0 Prime/$59 Spend) @ Amazon AU / PS5 $26.94 @ Amazon US via AU",
+      "url": "https://www.ozbargain.com.au/node/987872",
+      "published": "2026-12-07T22:41:21Z",
+      "merchant": "Amazon US via AU",
+      "category": "Gaming",
+      "description": "One of the best Resident Evil remakes as it offers you freedom to explore the world compared to the RE2 and RE3 remakes that are essentially on rails \"corridor pathway\" to follow. Hard to …"
+    },
+    {
       "id": "987871",
-      "title": "Tred HD Recovery Boards $180; Tred Pro $220 (+Delivery /C&C) @ BCF",
+      "title": "Tred HD Recovery Boards $180, Tred Pro $220 + Delivery ($0 C&C/ in-Store) @ BCF",
       "url": "https://www.ozbargain.com.au/node/987871",
       "published": "2026-12-07T22:23:35Z",
       "merchant": "BCF",
-      "category": "Sports & Outdoors",
+      "category": "Automotive",
       "description": "Discounted recovery boards The HD is the middle-or-the-range model; Pro is the highest. Can’t usually get the GT base model at this price."
     },
     {
       "id": "987870",
-      "title": "Stanley Quencher H2.0 Tumbler with Handle and Straw 30 Oz in Sunrise $19.33+ Delivery ($0 Prime/ $59 Spend) @ Amazon AU",
+      "title": "Stanley Quencher H2.0 Tumbler with Handle and Straw 30Oz in Sunrise $19.33 + Delivery ($0 Prime/ $59 Spend) @ Amazon AU",
       "url": "https://www.ozbargain.com.au/node/987870",
       "published": "2026-12-07T22:11:48Z",
       "merchant": "Amazon AU",
@@ -40,7 +148,7 @@
     },
     {
       "id": "987867",
-      "title": "[Mac] 27 Lifetime Software Licences - 2 Macs Per App, No Subscriptions US$22.49 (~A$34.14) + GST @ StackSocial",
+      "title": "[macOS] 27 Software Lifetime Licences Bundle - 2 Macs Per App, No Subscriptions US$22.49 (~A$34.14) + GST @ StackSocial",
       "url": "https://www.ozbargain.com.au/node/987867",
       "published": "2026-12-07T21:29:41Z",
       "merchant": "StackSocial",
@@ -85,10 +193,10 @@
     },
     {
       "id": "987858",
-      "title": "Samsung Odyssey G5 34\" UltraWide QHD 165Hz FreeSync Curved Gaming Monitor $299 + Delivery ($0 C&C) @ Centre Com)",
+      "title": "Samsung Odyssey G5 34\" UltraWide QHD 165Hz FreeSync Curved Gaming Monitor $299 + Delivery ($0 C&C/ in-Store) @ Centre Com",
       "url": "https://www.ozbargain.com.au/node/987858",
       "published": "2026-12-07T15:10:31Z",
-      "merchant": "Centre Com)",
+      "merchant": "Centre Com",
       "category": "Computing",
       "description": "I haven't checked this against other deals/stores. Upgrade your gaming setup with the Samsung Odyssey G5 34\" 165Hz FreeSync Curved Gaming Monitor, offering WQHD resolution, 1000R …"
     },
@@ -103,7 +211,7 @@
     },
     {
       "id": "987856",
-      "title": "[PC, Mac] Build Your Own Software Bundle - 45 Premium Apps from US$1 (~A$1.52), iStat Menus, Mountain Duck & More @ BundleHunt",
+      "title": "[Win, macOS] Build Your Own Software Bundle: 45 Apps from US$1 (~A$1.52): iStat Menus, Mountain Duck & More + Fees @ BundleHunt",
       "url": "https://www.ozbargain.com.au/node/987856",
       "published": "2026-12-07T14:28:01Z",
       "merchant": "BundleHunt",
