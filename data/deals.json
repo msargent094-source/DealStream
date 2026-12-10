@@ -1,10 +1,37 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-10T13:29:09.487283Z",
+  "updatedAt": "2026-12-10T14:31:03.504195Z",
   "items": [
     {
+      "id": "988400",
+      "title": "[Refurb] Apple TV 4k (3rd Generation) 64GB $249, 128GB Wi-Fi + Ethernet $329 Delivered @ Apple",
+      "url": "https://www.ozbargain.com.au/node/988400",
+      "published": "2026-12-10T14:22:57Z",
+      "merchant": "Apple",
+      "category": "Electrical & Electronics",
+      "description": "Apple refurbished rarely disappoints, and you can also stack with gift cards from this Coles 20x Flybuys deal: https://www.ozbargain.com.au/node/987033 Not as cheap as the last time I saw them …"
+    },
+    {
+      "id": "988399",
+      "title": "Bosch Aerotwin A871S Front Windscreen Wiper Blades $48.00 + Delivery ($0 with Prime / $59 Spend) @ Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/988399",
+      "published": "2026-12-10T14:17:37Z",
+      "merchant": "Amazon AU",
+      "category": "Automotive",
+      "description": "There are other discounted Bosch Aerotwin wiper blades, on Amazon, but check to see if it is compatible with your car model. Bosch Aerotwin A871S Windscreen Wiper Blades Features : …"
+    },
+    {
+      "id": "988398",
+      "title": "Artiss Bathroom Cabinet Toilet Roll Holder 76cm - $17.95 + FREE Shipping [ONLINE Only] @ Decathlon AU",
+      "url": "https://www.ozbargain.com.au/node/988398",
+      "published": "2026-12-10T13:53:34Z",
+      "merchant": "Decathlon AU",
+      "category": "Home & Garden",
+      "description": "Here's a nice, small shelf to organise your bathroom (or be a cheap-ish Christmas present *) Features： • Multi-functional storage cabinet • Bottom cabinet with ventilated door • …"
+    },
+    {
       "id": "988396",
-      "title": "PC, Steam] LEGO Batman: Legacy of the Dark Knight $59.37 @ Fanatical",
+      "title": "[PC, Steam] LEGO Batman: Legacy of the Dark Knight $59.37 @ Fanatical",
       "url": "https://www.ozbargain.com.au/node/988396",
       "published": "2026-12-10T13:13:18Z",
       "merchant": "Fanatical",
@@ -49,7 +76,7 @@
     },
     {
       "id": "988370",
-      "title": "Xgimi Mogo 4 Projector with PowerBase Stand + 70\" Foldable Outdoor Screen Bundle + Case $1025.48 / Delivered @ Amazon AU",
+      "title": "XGIMI Mogo 4 Projector with PowerBase Stand + 70\" Foldable Outdoor Screen Bundle + Case $1,025.48 Delivered @ Amazon AU",
       "url": "https://www.ozbargain.com.au/node/988370",
       "published": "2026-12-10T11:26:58Z",
       "merchant": "Amazon AU",
@@ -67,7 +94,7 @@
     },
     {
       "id": "988360",
-      "title": "200x Cetirizine 10mg - Hayfever Relief Medication $14.99 Delivered @ PharmacySavings",
+      "title": "200x Cetirizine 10mg Hayfever Relief Medication $14.99 Delivered @ PharmacySavings",
       "url": "https://www.ozbargain.com.au/node/988360",
       "published": "2026-12-10T09:44:36Z",
       "merchant": "PharmacySavings",
@@ -166,10 +193,10 @@
     },
     {
       "id": "988335",
-      "title": "[WA] IKEA Lagan Oven White $69 in-Store @ IKEA, Perth",
+      "title": "[WA] IKEA Lagan Oven White $69 in-Store @ IKEA (Perth)",
       "url": "https://www.ozbargain.com.au/node/988335",
       "published": "2026-12-10T07:50:40Z",
-      "merchant": "IKEA, Perth",
+      "merchant": "IKEA (Perth)",
       "category": "Electrical & Electronics",
       "description": "By the registers at the end of the warehouse section."
     },
