@@ -1,10 +1,55 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-10T00:29:17.556276Z",
+  "updatedAt": "2026-12-10T01:29:26.851948Z",
   "items": [
     {
+      "id": "988270",
+      "title": "[VIC] 50% off Entire Menu (12pm–10pm, 12 Dec) @ Pappa Flock Watergardens",
+      "url": "https://www.ozbargain.com.au/node/988270",
+      "published": "2026-12-10T01:23:40Z",
+      "merchant": "Pappa Flock Watergardens",
+      "category": "Dining & Takeaway",
+      "description": "Full credit to Frugal Feeds for the heads-up. Pappa Flock is opening its first Victorian store at Watergardens this Saturday, with 50% off the entire menu from 12pm to 10pm AEDT. Where: Shop …"
+    },
+    {
+      "id": "988267",
+      "title": "Samsung Galaxy Ring $299 + Delivery Only @ JB Hi-Fi",
+      "url": "https://www.ozbargain.com.au/node/988267",
+      "published": "2026-12-10T01:05:18Z",
+      "merchant": "JB Hi-Fi",
+      "category": "Electrical & Electronics",
+      "description": "First post here so please be kind :) Galaxy Ring with $400 off RRP. Available colours are Titanium Black, Titanium Silver and Titanium Gold. Variety of sizes in stock. Delivery Only. The Galaxy …"
+    },
+    {
+      "id": "988263",
+      "title": "Apple MacBook Neo 13\" (A18 Pro, 8GB/512GB, Silver) $1169 Delivered @ Amazon AU (Pricebeat $1110.55 @ Officeworks)",
+      "url": "https://www.ozbargain.com.au/node/988263",
+      "published": "2026-12-10T00:58:39Z",
+      "merchant": "Officeworks)",
+      "category": "Computing",
+      "description": "Amazon currently have the 512GB MacBook Neo Silver for $1169 which is the same price as Apple Education. Price Beat at Officeworks brings it down to $1110.55"
+    },
+    {
+      "id": "988262",
+      "title": "Ugreen Hitune Max5c Wireless Headphones with Hybrid Noise Cancelling $46.33 + Delivery ($0 Prime/ $59 Spend) @ Ugreen Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/988262",
+      "published": "2026-12-10T00:38:33Z",
+      "merchant": "Ugreen Amazon AU",
+      "category": "Electrical & Electronics",
+      "description": "Budget-friendly, over-ear wireless headphones that pack high-resolution audio codecs, adaptive noise cancellation, and long battery life into a lightweight, foldable design. Back in stock. Get in …"
+    },
+    {
+      "id": "988261",
+      "title": "KitchenAid KF7 Fully Automatic Espresso Machine (Stainless Steel) $1,198.43 (RRP $2,199) Delivered @ Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/988261",
+      "published": "2026-12-10T00:33:12Z",
+      "merchant": "Amazon AU",
+      "category": "Electrical & Electronics",
+      "description": "RRP $2199. Looks like the cheapest yet according to Alexa price history & Bargain Radar where I spotted it. Only available in Stainless Steel, it is possible the price jumps back up after a few …"
+    },
+    {
       "id": "988260",
-      "title": "Ryobi 18V ONE+ 150mm Circular Saw 4Ah Kit $99 + Delivery ($0 C&C/ OnePass) @ Bunnings",
+      "title": "Ryobi 18V ONE+ 150mm Circular Saw 4Ah Kit $99 Delivered / C&C / in-Store @ Bunnings",
       "url": "https://www.ozbargain.com.au/node/988260",
       "published": "2026-12-10T00:08:10Z",
       "merchant": "Bunnings",
@@ -27,7 +72,7 @@
       "published": "2026-12-09T23:29:21Z",
       "merchant": "IKEA",
       "category": "Home & Garden",
-      "description": "Check your emails, probably targeted. Pretty good deal if you aren’t looking to spend a huge amount. Regret buying some stuff at the Black Friday sale! —— Valid from 10 December 2026 to 24 …"
+      "description": "Check your emails. Pretty good deal if you aren’t looking to spend a huge amount. Regret buying some stuff at the Black Friday sale! —— Valid from 10 December 2026 to 24 December 2026. The …"
     },
     {
       "id": "988255",
@@ -36,7 +81,7 @@
       "published": "2026-12-09T23:28:50Z",
       "merchant": "Broadway Shopping Centre",
       "category": "Groceries",
-      "description": "Two staff member walking around level 2 handing out samples, they gave me both flavours of mango and vanilla. Lactose free too!"
+      "description": "Two staff member walking around level 2 handing out samples, they gave me both flavours of mango and vanilla, I think there's a strawberry available too."
     },
     {
       "id": "988253",
@@ -157,7 +202,7 @@
     },
     {
       "id": "988238",
-      "title": "007 First Light (Deluxe Edition) $55.97 (50% off) @ Steam",
+      "title": "[Steam, PC] 007 First Light (Deluxe Edition) $55.97 (50% off) @ Steam",
       "url": "https://www.ozbargain.com.au/node/988238",
       "published": "2026-12-09T20:01:30Z",
       "merchant": "Steam",
@@ -175,7 +220,7 @@
     },
     {
       "id": "988236",
-      "title": "[Steam, Windows, MacOS, Linux] Hollow Knight $10.97 (50% off) / Hollow Knight: Silksong $22.12 (25% off) @ Steam",
+      "title": "[Steam, PC, MacOS, Linux] Hollow Knight $10.97 (50% off), Hollow Knight: Silksong $22.12 (25% off) @ Steam",
       "url": "https://www.ozbargain.com.au/node/988236",
       "published": "2026-12-09T19:01:05Z",
       "merchant": "Steam",
