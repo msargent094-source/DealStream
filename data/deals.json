@@ -1,7 +1,25 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-12T07:55:09.162253Z",
+  "updatedAt": "2026-12-12T09:26:59.178918Z",
   "items": [
+    {
+      "id": "988648",
+      "title": "[Android, WearOS] Minimal Watch Face - DA139 $0.17 (Was $1.69) @ Google Play",
+      "url": "https://www.ozbargain.com.au/node/988648",
+      "published": "2026-12-12T08:07:28Z",
+      "merchant": "Google Play",
+      "category": "Mobile",
+      "description": "Minimal Analog Watch Face for Wear OS You can find free coupons and other discounted watch faces in my catalog app. Catalog app"
+    },
+    {
+      "id": "988647",
+      "title": "Motorola Moto G86 128GB/8GB $282.15 Delivered @ Mobileciti",
+      "url": "https://www.ozbargain.com.au/node/988647",
+      "published": "2026-12-12T07:55:12Z",
+      "merchant": "Mobileciti",
+      "category": "Mobile",
+      "description": "Not ATL but still a reasonably good price for Moto G86 128/8 available in both colours. Here's the screenshot: https://imgur.com/a/sfFTXta"
+    },
     {
       "id": "988640",
       "title": "Dreame Aqua10 Roller AE Robot Vacuum Cleaner $959 (RRP $2,399) + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
@@ -31,12 +49,12 @@
     },
     {
       "id": "988634",
-      "title": "Up to 25% off Gift Cards @ Qantas Marketplace (points purchase)",
+      "title": "Redeem Selected Gift Cards (e.g. TCN Home) with 20%-30% Less Qantas Points @ Qantas Marketplace",
       "url": "https://www.ozbargain.com.au/node/988634",
       "published": "2026-12-12T06:36:00Z",
-      "merchant": "Qantas Marketplace (points purchase)",
-      "category": "Electrical & Electronics",
-      "description": "Includes Home Gift Card which covers JB HI FI, The Good Guys. Good alternative to flights"
+      "merchant": "Qantas Marketplace",
+      "category": "Other",
+      "description": "Includes Home Gift Card which covers JB Hi-Fi, The Good Guys. Good alternative to flights"
     },
     {
       "id": "988633",
