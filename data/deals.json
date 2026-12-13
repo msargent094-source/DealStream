@@ -1,7 +1,16 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-13T09:33:00.509092Z",
+  "updatedAt": "2026-12-13T10:15:45.792069Z",
   "items": [
+    {
+      "id": "988750",
+      "title": "50% off + $0 Delivery on Your First 2 Orders (Max $20 off Per Order, Fees Apply) @ DoorDash (New Customers)",
+      "url": "https://www.ozbargain.com.au/node/988750",
+      "published": "2026-12-13T09:55:59Z",
+      "merchant": "DoorDash (New Customers)",
+      "category": "Other",
+      "description": "50% off + $0 delivery fee on your first two orders 1 Download the app and explore what's in your area. 2 Order from thousands of restaurants, grocers, pharmacies, florists and more. 3 Enter the …"
+    },
     {
       "id": "988748",
       "title": "[PC, Mac, PS5, XSX] Path of Exile 2 (1.0 Full Release) - Now Free to Play @ Path of Exile / Steam / Epic / Consoles",
@@ -22,10 +31,10 @@
     },
     {
       "id": "988745",
-      "title": "EUREKA E20 Evo Plus Black Robot Vacuum & Mop, Bagless Self-Emptying $259 (RRP $369) Delivered @ Midea Group AU Amazon",
+      "title": "EUREKA E20 Evo Plus Black Robot Vacuum & Mop, Bagless Self-Emptying $259 (RRP $369) Delivered @ Midea Group AU via Amazon AU",
       "url": "https://www.ozbargain.com.au/node/988745",
       "published": "2026-12-13T08:32:37Z",
-      "merchant": "Midea Group AU Amazon",
+      "merchant": "Midea Group AU via Amazon AU",
       "category": "Electrical & Electronics",
       "description": "seems like it is slightly different to the other model (10000 Pa vs 8000 Pa - see other link: https://www.ozbargain.com.au/node/977145) 259 for slightly better features (mopping probably still …"
     },
@@ -49,7 +58,7 @@
     },
     {
       "id": "988738",
-      "title": "[iOS] Free: Tank Battle: Phantom Column Full Version (Was A$4.99) @ Apple App Store",
+      "title": "[iOS] Free: Tank Battle: Phantom Column Full Version (Was $4.99) @ Apple App Store",
       "url": "https://www.ozbargain.com.au/node/988738",
       "published": "2026-12-13T07:12:43Z",
       "merchant": "Apple App Store",
@@ -184,10 +193,10 @@
     },
     {
       "id": "988712",
-      "title": "Ninja Nutri Precision Blender (900w - BN451) $49 + $10 Delivery/$0 eBay Plus @ Bing Lee eBay/ Bing Lee C&C/ + $9 Delivery",
+      "title": "Ninja Nutri Precision Blender 900W BN451 $49 + $10 Delivery ($0 eBay Plus) @ Bing Lee eBay / + $9 Delivery ($0 C&C) @ Bing Lee",
       "url": "https://www.ozbargain.com.au/node/988712",
       "published": "2026-12-13T02:37:52Z",
-      "merchant": "Bing Lee eBay/ Bing Lee C&C/ + $9 Delivery",
+      "merchant": "Bing Lee",
       "category": "Electrical & Electronics",
       "description": "bing lee link, c&c/+$9 Delivery Key Features: 900W motor pulverises tough ingredients for smooth results. Pro Extractor Blade breaks down ingredients for nutrient-rich drinks. Blend directly …"
     },
