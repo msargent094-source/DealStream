@@ -1,15 +1,60 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-15T04:24:52.453801Z",
+  "updatedAt": "2026-12-15T05:24:39.133070Z",
   "items": [
     {
+      "id": "989030",
+      "title": "$10 Promo Credit on $250 Amazon Gift Card Spend in 1 Transaction (First 5,000 Orders) @ Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/989030",
+      "published": "2026-12-15T05:21:35Z",
+      "merchant": "Amazon AU",
+      "category": "Other",
+      "description": "Same as the BF deal. The first 5000 orders who enter the promotional code “GET10GC” in the “redeem a Gift Card or Promotional Code” box at checkout when purchasing $250 or more in …"
+    },
+    {
+      "id": "989029",
+      "title": "[Switch 2] Fire Emblem: Fortune’s Weave Dagdan Collection $149 + Delivery (Was $184) @ JB Hi-Fi",
+      "url": "https://www.ozbargain.com.au/node/989029",
+      "published": "2026-12-15T05:19:22Z",
+      "merchant": "JB Hi-Fi",
+      "category": "Gaming",
+      "description": "Somehow back in stock and discounted, can't imagine there's much stock, doesn't include the DLC. Includes: Fire Emblem: Fortune's Weave game card SteelBook case …"
+    },
+    {
+      "id": "989025",
+      "title": "UNITEK 9-in-1 USB-C Hub (D1026B) with 4K HDMI, 100W PD $16.10 (RRP $79.95) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/989025",
+      "published": "2026-12-15T04:45:28Z",
+      "merchant": "Amazon AU",
+      "category": "Computing",
+      "description": "There are some reasonable drawbacks here, but at this price it seems worth a shot to me to keep on hand as a backup. - 4K is only at 30Hz, and using two displays limits both to 1080p. - The RRP is …"
+    },
+    {
+      "id": "989023",
+      "title": "Michelin Pilot Sport 5 235/45R18 4 for $1199.96 Fitted + Bonus $250 Costco Shop Card @ Costco (Membership Required)",
+      "url": "https://www.ozbargain.com.au/node/989023",
+      "published": "2026-12-15T04:39:09Z",
+      "merchant": "Costco (Membership Required)",
+      "category": "Automotive",
+      "description": "The Pilot Sport 5 is Michelin's proper performance tyre — the one you buy when you actually care what's between the car and the road (debatable as always….I know). Right now …"
+    },
+    {
+      "id": "989021",
+      "title": "Intel Core Ultra 7 270K Plus Processor $383.75 Delivered @ Mwave",
+      "url": "https://www.ozbargain.com.au/node/989021",
+      "published": "2026-12-15T04:24:29Z",
+      "merchant": "Mwave",
+      "category": "Computing",
+      "description": "Great price on the best bang for your buck CPU on the market. This demolishes anything and everything near this price tag by a mile in multi-threaded tasks as well as single threaded tasks. Some of …"
+    },
+    {
       "id": "989018",
-      "title": "Go Troppo Go Simply 500/50mbps Plan, First Month Free, Only $79.95 Win $20,000 Cash Drawn Feb 28th",
+      "title": "nbn FTTP or HFC 500/50: First Month Free (New Customers, $79.95/M Ongoing) @ GoTroppo",
       "url": "https://www.ozbargain.com.au/node/989018",
       "published": "2026-12-15T04:15:27Z",
-      "merchant": "",
+      "merchant": "GoTroppo",
       "category": "Internet",
-      "description": "Go Troppo is offering the first month completely free on their 500/50Mbps plan and you automatically go into the draw to win a car or $20,000 cash, you decide, simply for being a customer. Drawn …"
+      "description": "Go Troppo is offering the first month completely free on their 500/50Mbps plan."
     },
     {
       "id": "989007",
@@ -54,7 +99,7 @@
       "published": "2026-12-15T03:12:13Z",
       "merchant": "Rabobank",
       "category": "Financial",
-      "description": "Another 0.15% increase from Rabo on 15/12/2026 without any move from RBA. Highest honeymoon rate without hoops in the market atm. If you are not a new customer of Rabobank, you should transfer your …"
+      "description": "Another 0.15% increase from Rabo on 15/12/2026 without any move from RBA. Highest honeymoon rate without hoops in the market atm. When you are no longer a new customer after 4 months, you should …"
     },
     {
       "id": "989001",
