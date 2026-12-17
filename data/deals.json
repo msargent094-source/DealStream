@@ -1,13 +1,85 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-17T01:31:54.297039Z",
+  "updatedAt": "2026-12-17T02:33:22.331205Z",
   "items": [
     {
+      "id": "989341",
+      "title": "🎄 Christmas/ Boxing Day Special: 20% off! 🎁 Coupon Code: GIFTGLOW20 Celebrate Christmas with O’Naarie Beauté and Enjoy 20% off",
+      "url": "https://www.ozbargain.com.au/node/989341",
+      "published": "2026-12-17T02:31:34Z",
+      "merchant": "",
+      "category": "Health & Beauty",
+      "description": "COUPON CODE: GIFTGLOW20 Celebrate Christmas with O’Naarie Beauté and enjoy 20% OFF our skincare favourites! ✨ Christmas/ Boxing Day Sale Deals: Strawberry PDRN Serum 30ml | Was $49.95 – NOW …"
+    },
+    {
+      "id": "989340",
+      "title": "Nintendo Switch 2 Console $649 Delivered @ Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/989340",
+      "published": "2026-12-17T02:29:38Z",
+      "merchant": "Amazon AU",
+      "category": "Gaming",
+      "description": "Was looking for one of these last night for my husband to be able to play the new Tomb Raider game in the new year and saw they were $679 at both Amazon and Officeworks yesterday. Looks like Amazon …"
+    },
+    {
+      "id": "989338",
+      "title": "HP OMEN 35L Gaming Desktop: Intel Ultra 7 270K, 32GB RAM, 2TB SSD, RTX 5080 $4399 Delivered @ HP eBay",
+      "url": "https://www.ozbargain.com.au/node/989338",
+      "published": "2026-12-17T02:23:45Z",
+      "merchant": "HP eBay",
+      "category": "Computing",
+      "description": "For those who missed out last time. Not as good as that Ultra 285K/64GB deal, but we can’t all be winners HyperX OMEN 35L Gaming Desktop Intel Ultra 7 270K 32GB 2TB SSD RTX 5080"
+    },
+    {
+      "id": "989337",
+      "title": "Flying Goose Sriracha Black Chilli 455ml: 3 for $17.90 + Delivery @ Petits Tresors",
+      "url": "https://www.ozbargain.com.au/node/989337",
+      "published": "2026-12-17T02:16:57Z",
+      "merchant": "Petits Tresors",
+      "category": "Groceries",
+      "description": "Sriracha fans, this one's for you! 🌶️ Buy 2 bottles of Flying Goose Sriracha Black Chilli 455ml and get a third FREE. That's 3 bottles for $17.90 (normally $26.85). Drizzle it over …"
+    },
+    {
+      "id": "989336",
+      "title": "nbn FTTP, HFC, FTTN/C to FTTP 500/50 $69/M for 12 Months | OptiComm 500/50 $73/M for 12 Months (New & Moving Customers) @ Origin",
+      "url": "https://www.ozbargain.com.au/node/989336",
+      "published": "2026-12-17T02:15:27Z",
+      "merchant": "Origin",
+      "category": "Internet",
+      "description": "For those that prefer 12 month nbn and OptiComm deals. Download/Upload Speed Promo Price Technology 500/50 $69/month for 12 months nbn FTTP, HFC and homes changing from nbn …"
+    },
+    {
+      "id": "989330",
+      "title": "[Android] Wreckfest - Demolition Racing $0.15, Titan Quest $0.15, Chicken Police - Paint it RED! $0.15 @ Google Play",
+      "url": "https://www.ozbargain.com.au/node/989330",
+      "published": "2026-12-17T01:48:56Z",
+      "merchant": "Google Play",
+      "category": "Gaming",
+      "description": "Wreckfest - Demolition Racing 🏁 Wreckfest is jam-packed with upgrade and customization options. Whether you are preparing for your next demolition derby with reinforced bumpers, roll cages, …"
+    },
+    {
+      "id": "989329",
+      "title": "[NSW] 100 Free Iced Coffees from 12-3pm Friday (18/12) @ Yogurberry (Bondi)",
+      "url": "https://www.ozbargain.com.au/node/989329",
+      "published": "2026-12-17T01:45:14Z",
+      "merchant": "Yogurberry (Bondi)",
+      "category": "Dining & Takeaway",
+      "description": "@onacoffee x Yogurberry, Bondi pop up this Friday, 12 till 3. 100 free iced coffees and Raspberry Candy tastings. Shop 4/164-176 Campbell Parade, Bondi"
+    },
+    {
+      "id": "989328",
+      "title": "Anna: Save US$20 (~A$31) in Your First Month or Get 12 Months Free (30 Days Free, No Card) @ Anna",
+      "url": "https://www.ozbargain.com.au/node/989328",
+      "published": "2026-12-17T01:43:32Z",
+      "merchant": "Anna",
+      "category": "Computing",
+      "description": "Rep post, I work on Anna. Anna is an assistant you text on WhatsApp or iMessage. Send it receipts and school emails and it keeps track of the money stuff: return deadlines, free trials about to …"
+    },
+    {
       "id": "989327",
-      "title": "HP OmniBook 5 Laptop 14\" 2K OLED Intel 5 320 16GB 512GB SSD $855 @ eBay Australia",
+      "title": "HP OmniBook 5 14\" 2K OLED Laptop: Intel 5 320, 16GB RAM, 512GB SSD $899.20 Delivered @ HP eBay",
       "url": "https://www.ozbargain.com.au/node/989327",
       "published": "2026-12-17T01:21:55Z",
-      "merchant": "eBay Australia",
+      "merchant": "HP eBay",
       "category": "Computing",
       "description": "Item specifics Condition Brand New: A brand-new, unused, unopened, undamaged item in its original packaging (where packaging … Read moreabout the condition Brand OmniBook Screen Size …"
     },
@@ -40,7 +112,7 @@
     },
     {
       "id": "989321",
-      "title": "HP Omen Gaming Laptop 14\" 3K OLED Intel Ultra 9 285H 64GB 1TB SSD RTX 5070 $3499.20 Delivered @ HP eBay",
+      "title": "HP Omen 14\" 3K OLED Gaming Laptop: Intel Ultra 9 285H, 64GB RAM, 1TB SSD, RTX 5070 $3499.20 Delivered @ HP eBay",
       "url": "https://www.ozbargain.com.au/node/989321",
       "published": "2026-12-17T00:48:09Z",
       "merchant": "HP eBay",
@@ -202,7 +274,7 @@
     },
     {
       "id": "989298",
-      "title": "Peugeot Men’s Vintage 14K Gold Plated Watch $33.90 + Delivery ($0 with Prime/$59 Spend) @ Amazon AU",
+      "title": "Peugeot Men’s Vintage 14K Gold Plated Watch $33.90 + Delivery ($0 with Prime / $59 Spend) @ Amazon AU",
       "url": "https://www.ozbargain.com.au/node/989298",
       "published": "2026-12-16T22:35:11Z",
       "merchant": "Amazon AU",
