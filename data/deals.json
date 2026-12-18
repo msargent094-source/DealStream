@@ -1,13 +1,85 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-18T03:24:35.289486Z",
+  "updatedAt": "2026-12-18T05:04:28.769351Z",
   "items": [
     {
+      "id": "989507",
+      "title": "Panasonic Evolta AA Alkaline Battery 18-Pack $8 + Delivery ($0 C&C) @ Bing Lee",
+      "url": "https://www.ozbargain.com.au/node/989507",
+      "published": "2026-12-18T04:46:14Z",
+      "merchant": "Bing Lee",
+      "category": "Electrical & Electronics",
+      "description": "if you are willing to C&C cheaper than amazon rn. (Currently $12.60 S&S) I think atl amazon was $9 S&S. woops sorry someone posted for $7.20 S&S last time. …"
+    },
+    {
+      "id": "989505",
+      "title": "[VIC] 60-Minute Cruise $25 Per Adult, up to 6 Kids Free (Geelong & Portarlington) @ Port Phillip Ferries",
+      "url": "https://www.ozbargain.com.au/node/989505",
+      "published": "2026-12-18T04:34:53Z",
+      "merchant": "Port Phillip Ferries",
+      "category": "Travel",
+      "description": "I selected one adult and six kids aged 4–16 for the 1.30pm Boxing Day cruise from Geelong. The booking page showed $25 total including GST for all seven. Select the adult ticket first to unlock …"
+    },
+    {
+      "id": "989504",
+      "title": "Real Techniques Miracle Complexion Sponge, 4 Pieces $15.99 (RRP $54.99) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/989504",
+      "published": "2026-12-18T04:29:51Z",
+      "merchant": "Amazon AU",
+      "category": "Health & Beauty",
+      "description": "Features: A 3-In-1 Multi-Functional Makeup Sponge Leaves You With A Complexion That'S Smooth, Enhanced And Gorgeous Revolutionary Foam Technology Precision Tip Covers Blemishes …"
+    },
+    {
+      "id": "989503",
+      "title": "DJI Osmo Pocket 3 Creator Combo $497 @ Officeworks",
+      "url": "https://www.ozbargain.com.au/node/989503",
+      "published": "2026-12-18T04:26:15Z",
+      "merchant": "Officeworks",
+      "category": "Electrical & Electronics",
+      "description": "Edit: It turns out to be available for Click & Collect or delivery purchase if your state has stock It looks like pretty good deal. You can order click and collect if there is no stock . I saw …"
+    },
+    {
+      "id": "989501",
+      "title": "Cosmoblaze 30\" Single Row LED Light Bar with Wiring Harness $15 Delivered @ Elinz",
+      "url": "https://www.ozbargain.com.au/node/989501",
+      "published": "2026-12-18T04:07:28Z",
+      "merchant": "Elinz",
+      "category": "Automotive",
+      "description": "Elinz has the 30\" Cosmoblaze light bar (CBSRS530) down to $15 from $149.95. The cart accepted 10 at $15 each when I checked. Free registered eParcel delivery came up for Sydney (2000) and …"
+    },
+    {
+      "id": "989499",
+      "title": "Boost $300 12-Month Prepaid Plan $238, Optus $350 12-Month Prepaid Plan $199 Delivered @ Auditech",
+      "url": "https://www.ozbargain.com.au/node/989499",
+      "published": "2026-12-18T03:45:52Z",
+      "merchant": "Auditech",
+      "category": "Mobile",
+      "description": "Boost $300 Prepaid SIM Starter Kit $238 delivered. Free eParcel with transit cover and signature on delivery included (a paid service at other sellers). Receive 300GB data if activate by …"
+    },
+    {
+      "id": "989498",
+      "title": "be quiet! Pure Base 501 LX Black ATX Case incl. 4 ARGB Fans & Hub $69 + Delivery ($0 VIC C&C) @ PC Case Gear",
+      "url": "https://www.ozbargain.com.au/node/989498",
+      "published": "2026-12-18T03:34:09Z",
+      "merchant": "PC Case Gear",
+      "category": "Computing",
+      "description": "Spotted the black Pure Base 501 LX (BGW78) on clearance at PCCG for $69, down from $159. Pretty good value considering it comes with four Light Wings LX PWM fans and a six-port ARGB/PWM hub. You get …"
+    },
+    {
+      "id": "989497",
+      "title": "[Pre Order] Samsung 65\" The Frame (2025) TV QA65LS03FAWXXY + 24\" Odyssey G30H Monitor $999 + Del @ Samsung Gov EPP (Ex. TAS, NT)",
+      "url": "https://www.ozbargain.com.au/node/989497",
+      "published": "2026-12-18T03:30:51Z",
+      "merchant": "Samsung Gov EPP (Ex. TAS, NT)",
+      "category": "Electrical & Electronics",
+      "description": "If you have access to the government store, this frame tv + free 24 inch gaming monitor (LS24HG302EEXXY) is on pre order with delivery from 7 Jan 2027. Stack with 5% first order, 5% code via live …"
+    },
+    {
       "id": "989496",
-      "title": "[VIC] Saltbush Nutrition Air Dried Steak Biltong Samples @ Bourke St Mall",
+      "title": "[VIC] Free Saltbush Nutrition Air Dried Steak Biltong Samples @ Bourke Street Mall",
       "url": "https://www.ozbargain.com.au/node/989496",
       "published": "2026-12-18T03:19:24Z",
-      "merchant": "Bourke St Mall",
+      "merchant": "Bourke Street Mall",
       "category": "Groceries",
       "description": "Freebies just at Bourke St Mall at JD. Come in small packets. Guy was super friendly too."
     },
@@ -22,10 +94,10 @@
     },
     {
       "id": "989492",
-      "title": "[Android, iOS] Store & Forget Home Inventory App: Free Lifetime BYOK Unlock with Code @ Hyper Koala Studio",
+      "title": "[Android, iOS] Store & Forget App - Bring Your Own AI Key Free Unlock @ Hyper Koala Studio Google Play & Apple App Stores",
       "url": "https://www.ozbargain.com.au/node/989492",
       "published": "2026-12-18T02:42:50Z",
-      "merchant": "Hyper Koala Studio",
+      "merchant": "Hyper Koala Studio Google Play & Apple App Stores",
       "category": "Mobile",
       "description": "Store & Forget is a home inventory app. Take a photo of something and the app fills in its details, then search later to find which box or shelf it's in. This code unlocks BYOK mode for …"
     },
@@ -184,7 +256,7 @@
     },
     {
       "id": "989469",
-      "title": "$10 Chrissy Credit via SMS for Club Members (Activation Required) @ BCF",
+      "title": "$10 Store Credit via SMS for Club Members (Activation Required) @ BCF",
       "url": "https://www.ozbargain.com.au/node/989469",
       "published": "2026-12-18T00:33:39Z",
       "merchant": "BCF",
