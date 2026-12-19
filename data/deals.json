@@ -1,19 +1,37 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-19T12:33:37.026454Z",
+  "updatedAt": "2026-12-19T13:27:12.154522Z",
   "items": [
     {
+      "id": "989686",
+      "title": "20% off Apple Gift Card",
+      "url": "https://www.ozbargain.com.au/node/989686",
+      "published": "2026-12-19T13:15:36Z",
+      "merchant": "",
+      "category": "Electrical & Electronics",
+      "description": "I see there is 20% off Apple gift card on https://dundle.com/au/itunes/200-aud-au/ $200 value sell for $159.99, if anyone purchased from here? Is it reliable ?"
+    },
+    {
+      "id": "989685",
+      "title": "UGREEN CCC Certified 25W Magsafe Power Bank 10000mAh with Built-… $95.98 (RRP $159.99) Delivered @ UGREEN GROUP LIMITED AU Amazo",
+      "url": "https://www.ozbargain.com.au/node/989685",
+      "published": "2026-12-19T13:00:58Z",
+      "merchant": "UGREEN GROUP LIMITED AU Amazo",
+      "category": "Mobile",
+      "description": "Features: CCC Certification: Power bank certification varies by region. This portable charger has certifications CCC, meeting mandatory requirements in the USA, EU, CN. It avoids airport …"
+    },
+    {
       "id": "989681",
-      "title": "NRMA 50% off Roadside Assistance - Everyday Care $69.50 | Complete Care $124.50 | Ultimate Care $154.50",
+      "title": "[NSW, ACT] 50% off 1-Year Roadside Assistance - Everyday Care $69.50, Complete Care $124.50, Ultimate Care $154.50 @ NRMA",
       "url": "https://www.ozbargain.com.au/node/989681",
       "published": "2026-12-19T12:11:29Z",
-      "merchant": "",
+      "merchant": "NRMA",
       "category": "Automotive",
       "description": "Nrma 50% off Roadside Assistance Everyday Care $69.50 (usually $139.00) Complete Care $124.50 (usually $249.00) Ultimate Care $154.50 (usually $309.00) Offer is 50% discount on Roadside assistance …"
     },
     {
       "id": "989680",
-      "title": "Creality Buy 6 Save 25% – e.g. SpacePi X4 $171.75, X4L $141.75, Plus $96.75 (+ 5 Accessories from $11.21) @ Creality AU",
+      "title": "Save 25% on 6 Accessories: e.g. SpacePi X4 $171.75, X4L $141.75, Plus $96.75 + Cost of 5 Accessories from $11.21 @ Creality AU",
       "url": "https://www.ozbargain.com.au/node/989680",
       "published": "2026-12-19T12:02:49Z",
       "merchant": "Creality AU",
@@ -35,12 +53,12 @@
       "url": "https://www.ozbargain.com.au/node/989674",
       "published": "2026-12-19T10:52:59Z",
       "merchant": "Pop Phones",
-      "category": "Electrical & Electronics",
+      "category": "Mobile",
       "description": "Enjoy a more comfortable, secure and convenient smartphone experience with the ZAGG Gear4 MagSafe Ring Snap 360°. Designed for MagSafe-compatible iPhones and magnetic phone cases, this versatile …"
     },
     {
       "id": "989672",
-      "title": "$10 Off First Order @ Fantuan Delivery App",
+      "title": "$10 off Minimum $20 First Order with Select Merchants @ Fantuan Delivery App",
       "url": "https://www.ozbargain.com.au/node/989672",
       "published": "2026-12-19T10:50:58Z",
       "merchant": "Fantuan Delivery App",
@@ -49,7 +67,7 @@
     },
     {
       "id": "989671",
-      "title": "[PC, Steam] Ghost of Tsushima Director's Cut AU $39.31 @ GameBillet",
+      "title": "[PC, Steam] Ghost of Tsushima Director's Cut A$39.31 @ GameBillet",
       "url": "https://www.ozbargain.com.au/node/989671",
       "published": "2026-12-19T10:41:32Z",
       "merchant": "GameBillet",
@@ -58,12 +76,12 @@
     },
     {
       "id": "989670",
-      "title": "15% Off All Orders @ Bami Vietnamese",
+      "title": "[VIC, SA] 15% Off All Orders @ Bami Vietnamese",
       "url": "https://www.ozbargain.com.au/node/989670",
       "published": "2026-12-19T10:31:15Z",
       "merchant": "Bami Vietnamese",
       "category": "Dining & Takeaway",
-      "description": "I saw a notification for a discount code. Also you get 25% off your first order. PROMO18-20DEC2026 Jingle bells and holiday cheer. Your weekend savings deal is here! Fill up your cart and don't …"
+      "description": "I saw a notification for a discount code. Also you get 25% off your first order. PROMO 18-20 DEC 2026 Jingle bells and holiday cheer. Your weekend savings deal is here! Fill up your cart and …"
     },
     {
       "id": "989663",
@@ -94,7 +112,7 @@
     },
     {
       "id": "989652",
-      "title": "Macpac Cascade AzTec V2 75L Hiking Pack $220 (Was $600) Delivered / C&C / in-Store @ BCF",
+      "title": "Macpac Cascade AzTec V2 75L Hiking Pack $220 (Was $600) Delivered / C&C / in Limited Stores @ BCF",
       "url": "https://www.ozbargain.com.au/node/989652",
       "published": "2026-12-19T07:47:37Z",
       "merchant": "BCF",
@@ -103,7 +121,7 @@
     },
     {
       "id": "989651",
-      "title": "Scorpion EXO-491 Matt Black Helmet $104.90 (RRP $299.94) Delivered @ Peter Stevens",
+      "title": "Scorpion EXO-491 Matt Black Helmet Size S/L/2XL Only $104.90 (RRP $299.94) Delivered @ Peter Stevens",
       "url": "https://www.ozbargain.com.au/node/989651",
       "published": "2026-12-19T07:24:34Z",
       "merchant": "Peter Stevens",
