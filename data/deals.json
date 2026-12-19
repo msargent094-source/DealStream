@@ -1,13 +1,31 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-19T14:26:09.172932Z",
+  "updatedAt": "2026-12-19T15:25:41.601840Z",
   "items": [
     {
+      "id": "989689",
+      "title": "[PC, Epic] Free - 1000xRESIST @ Epic Games",
+      "url": "https://www.ozbargain.com.au/node/989689",
+      "published": "2026-12-19T15:07:26Z",
+      "merchant": "Epic Games",
+      "category": "Gaming",
+      "description": "Next freebie from Epic games. As usual, available from 2am AEST. Checkout https://store.epicgames.com/purchase?offers=1-ada7b5750a1e45…"
+    },
+    {
+      "id": "989688",
+      "title": "[iOS, Android] Free: Bercea Plus Lifetime Unlock in Bercea Baby Sleep Tracker (Open by 3 Jan) @ App Store & Google Play",
+      "url": "https://www.ozbargain.com.au/node/989688",
+      "published": "2026-12-19T14:29:37Z",
+      "merchant": "App Store & Google Play",
+      "category": "Mobile",
+      "description": "I'm the developer of Bercea (hence the Associated tag), a baby sleep tracker for iPhone and Android. Until 3 January 2027 inclusive, anyone who opens the app gets Bercea Plus free, for …"
+    },
+    {
       "id": "989687",
-      "title": "50% off blind boxes @EB Game",
+      "title": "50% Off Blind Boxes @ EB Games",
       "url": "https://www.ozbargain.com.au/node/989687",
       "published": "2026-12-19T14:03:35Z",
-      "merchant": "",
+      "merchant": "EB Games",
       "category": "Toys & Kids",
       "description": "Plenty of blind boxes, some popmart ones and some pretty good deals :)"
     },
