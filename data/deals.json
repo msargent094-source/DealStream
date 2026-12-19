@@ -1,13 +1,40 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-19T07:31:59.940943Z",
+  "updatedAt": "2026-12-19T08:30:27.852395Z",
   "items": [
     {
+      "id": "989661",
+      "title": "$8 First Bill: Standard 45GB 5G Mobile Plan (then $37/mo) or Home Fast 25/10 NBN (then $59/mo)",
+      "url": "https://www.ozbargain.com.au/node/989661",
+      "published": "2026-12-19T08:24:33Z",
+      "merchant": "",
+      "category": "Internet",
+      "description": "8 Networks is offering an $8 first bill (including sign-up) on two plans as part of its Perth Scorchers partnership: Standard 45GB 5G (mobile): $8 for the first bill including sign-up, then …"
+    },
+    {
+      "id": "989655",
+      "title": "[Android, WearOS] DADAM92: Christmas - DADAM93: NY Digital Free / 4 Discounted Watch Faces $0.15-$0.28 Each @ Google Play",
+      "url": "https://www.ozbargain.com.au/node/989655",
+      "published": "2026-12-19T08:08:10Z",
+      "merchant": "Google Play",
+      "category": "Mobile",
+      "description": "Merry Christmas and Happy New Year Everyone DADAM93: NY Digital Watch Face - $0 (Was $1.49) DADAM38: Analog Watch Face - $0.23 (Was $2.29) DADAM39: Modern Dark Dial - $0.15 (Was $1.49) DADAM40: …"
+    },
+    {
+      "id": "989652",
+      "title": "Macpac Cascade AzTec V2 75L Hiking Pack $220 Delivered / C&C / in-Store (Was $600) @ BCF",
+      "url": "https://www.ozbargain.com.au/node/989652",
+      "published": "2026-12-19T07:47:37Z",
+      "merchant": "BCF",
+      "category": "Sports & Outdoors",
+      "description": "🎒 Big pack energy without the big pack bill 😄 $220 clearance at BCF, down from $290 at BCF in July and well under the $600 was price Macpac lists its Cascade 75L at $559.99 member price …"
+    },
+    {
       "id": "989651",
-      "title": "Scorpion EXO-491 Matt Black Helmet $104.90 delivered @PeterStevens ($299.94 RRP)",
+      "title": "Scorpion EXO-491 Matt Black Helmet $104.90 Delivered @ Peter Stevens ($299.94 RRP)",
       "url": "https://www.ozbargain.com.au/node/989651",
       "published": "2026-12-19T07:24:34Z",
-      "merchant": "",
+      "merchant": "Peter Stevens ($299.94 RRP)",
       "category": "Automotive",
       "description": "Currently on sale for what seems like a decent price. With many sizes available. Listed in the Winter24 catalogue so this is likely a 23-24 production year. Clear visor and drop down sun visor. Not …"
     },
@@ -166,12 +193,12 @@
     },
     {
       "id": "989606",
-      "title": "Panasonic DP-UB820 $649 (In-Store Only) @ JB Hi-Fi",
+      "title": "Panasonic DP-UB820 $649 C&C / In-Store Only @ JB Hi-Fi",
       "url": "https://www.ozbargain.com.au/node/989606",
       "published": "2026-12-19T03:05:18Z",
       "merchant": "JB Hi-Fi",
       "category": "Entertainment",
-      "description": "Panasonic DP-UB820 $649 @ JB Hi-Fi A few stores still have stock. In store only."
+      "description": "Panasonic DP-UB820 $649 @ JB Hi-Fi A few stores still have stock. Click & collect or in-stores only."
     },
     {
       "id": "989603",
@@ -211,7 +238,7 @@
     },
     {
       "id": "989599",
-      "title": "Ubiquiti UniFi UDR7 Dream Router 7 - $479 (Was $519) + Shipping @ Umart",
+      "title": "Ubiquiti UniFi UDR7 Dream Router 7 - $479 (Was $519) + Shipping ($0 C&C) @ Umart",
       "url": "https://www.ozbargain.com.au/node/989599",
       "published": "2026-12-19T02:10:03Z",
       "merchant": "Umart",
@@ -220,10 +247,10 @@
     },
     {
       "id": "989598",
-      "title": "3-Piece Exhaust Pipe Expander Kit $24.99 + Shipping @ WJ Wholesale",
+      "title": "3-Piece Exhaust Pipe Expander Kit $24.99 + Delivery ($0 VIC C&C) @ WEIJIA WHOLESALE",
       "url": "https://www.ozbargain.com.au/node/989598",
       "published": "2026-12-19T01:41:46Z",
-      "merchant": "WJ Wholesale",
+      "merchant": "WEIJIA WHOLESALE",
       "category": "Automotive",
       "description": "Description: 3-Piece Professional Exhaust Pipe Expander Kit for automotive exhaust repair and workshop use. Features: Complete 3-piece exhaust pipe expander set Helps expand exhaust pipes and …"
     },
