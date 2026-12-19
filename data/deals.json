@@ -1,19 +1,64 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-19T02:28:56.739699Z",
+  "updatedAt": "2026-12-19T03:32:13.887827Z",
   "items": [
     {
+      "id": "989609",
+      "title": "$10 Off $80+ Spend (Online Only) @ Liquorland",
+      "url": "https://www.ozbargain.com.au/node/989609",
+      "published": "2026-12-19T03:24:48Z",
+      "merchant": "Liquorland",
+      "category": "Alcohol",
+      "description": "Advertised on channel 7's cricket broadcast. Not sure when it ends, or if it's state based (viewed from NSW)"
+    },
+    {
+      "id": "989608",
+      "title": "Tool Pro 18v Spotlight - Clearance $15",
+      "url": "https://www.ozbargain.com.au/node/989608",
+      "published": "2026-12-19T03:19:36Z",
+      "merchant": "",
+      "category": "Automotive",
+      "description": "Great light, good quality tools assuming getting ready for their new line up"
+    },
+    {
+      "id": "989606",
+      "title": "Panasonic DP-UB820 $649 @ JB Hi-Fi In Store Only.",
+      "url": "https://www.ozbargain.com.au/node/989606",
+      "published": "2026-12-19T03:05:18Z",
+      "merchant": "JB Hi-Fi In Store Only.",
+      "category": "Entertainment",
+      "description": "Panasonic DP-UB820 $649 @ JB Hi-Fi A few stores still have stock. In store only."
+    },
+    {
+      "id": "989603",
+      "title": "[Switch 2] Kingdom Hearts Collection [I-III] $68.97 @ Nintendo eShop",
+      "url": "https://www.ozbargain.com.au/node/989603",
+      "published": "2026-12-19T02:46:47Z",
+      "merchant": "Nintendo eShop",
+      "category": "Gaming",
+      "description": "Been keeping an eye on this one and now it's on special and at an all-time low! Time to get ready for KH4 coming out late next year :) Needs 127gb of storage btw. Includes: • KINGDOM …"
+    },
+    {
+      "id": "989602",
+      "title": "Toolpro Set of 4 Pliers $18.99 >50% Off @ Supercheap Auto",
+      "url": "https://www.ozbargain.com.au/node/989602",
+      "published": "2026-12-19T02:45:30Z",
+      "merchant": "Supercheap Auto",
+      "category": "Electrical & Electronics",
+      "description": "Decent tools with life time warranty just in time to spend you $10 free credit. Track record is they are decent tools to begin with and+controversial take-all you will ever need for less than half …"
+    },
+    {
       "id": "989601",
-      "title": "[PC, Steam] Assassin's Creed: Valhalla 90% off, Complete $20.99, Ragnarok $14.99, Deluxe $11.99, Base $8.99",
+      "title": "[PC, Steam] Assassin's Creed: Valhalla 90% Off, Complete $20.99, Ragnarök $14.99, Deluxe $11.99, Base $8.99 @ Steam",
       "url": "https://www.ozbargain.com.au/node/989601",
       "published": "2026-12-19T02:18:30Z",
-      "merchant": "",
+      "merchant": "Steam",
       "category": "Gaming",
       "description": "So many different versions of this game and then two season passes but \"complete\" has to mean complete… right?"
     },
     {
       "id": "989600",
-      "title": "[iOS] FormClub Workout Tracker – Free Lifetime Full Exercise Library (Was $0.99, First 500) @ Apple App Store",
+      "title": "[iOS] FormClub Workout Tracker - Free Lifetime Full Exercise Library (Was $0.99, First 500) @ Apple App Store",
       "url": "https://www.ozbargain.com.au/node/989600",
       "published": "2026-12-19T02:15:22Z",
       "merchant": "Apple App Store",
@@ -22,10 +67,10 @@
     },
     {
       "id": "989599",
-      "title": "Ubiquiti Unifi Udr7 Dream Router 7 Router Umart Was $519 Now $479 + Shipping",
+      "title": "Ubiquiti UniFi UDR7 Dream Router 7 - $479 (Was $519) + Shipping @ Umart",
       "url": "https://www.ozbargain.com.au/node/989599",
       "published": "2026-12-19T02:10:03Z",
-      "merchant": "",
+      "merchant": "Umart",
       "category": "Computing",
       "description": "Umart has a discount on the Unifi Dream Router 7 at the moment. Not an ATL but a small discount for anyone looking to pick one up before Christmas."
     },
@@ -49,7 +94,7 @@
     },
     {
       "id": "989595",
-      "title": "[QLD] 25% off Domestic @ Brisbane Airport Parking",
+      "title": "[QLD] 25% off @ Brisbane Airport Parking",
       "url": "https://www.ozbargain.com.au/node/989595",
       "published": "2026-12-19T01:22:22Z",
       "merchant": "Brisbane Airport Parking",
@@ -76,7 +121,7 @@
     },
     {
       "id": "989591",
-      "title": "EcoFlow Delta 3 Max Plus 3000W Portable Power Station Black $2,599 @ Anaconda",
+      "title": "EcoFlow Delta 3 Max Plus 3000W Portable Power Station Black $2,599 (C&C/In-Store Only) @ Anaconda",
       "url": "https://www.ozbargain.com.au/node/989591",
       "published": "2026-12-18T23:46:58Z",
       "merchant": "Anaconda",
