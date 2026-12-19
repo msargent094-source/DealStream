@@ -1,14 +1,23 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-19T08:30:27.852395Z",
+  "updatedAt": "2026-12-19T09:31:59.733200Z",
   "items": [
     {
+      "id": "989663",
+      "title": "Glow in The Dark PLA 30% off / WA C&C @ Creative Monkey",
+      "url": "https://www.ozbargain.com.au/node/989663",
+      "published": "2026-12-19T09:13:56Z",
+      "merchant": "Creative Monkey",
+      "category": "Electrical & Electronics",
+      "description": "Glow in the Dark combines the easy printability of premium PLA with a vibrant glow that comes to life after exposure to light. Designed to produce bright, long-lasting luminescence, it's perfect …"
+    },
+    {
       "id": "989661",
-      "title": "$8 First Bill: Standard 45GB 5G Mobile Plan (then $37/mo) or Home Fast 25/10 NBN (then $59/mo)",
+      "title": "$8 First Bill: Standard 45GB 5G Mobile Plan ($37/Month Ongoing) or nbn 25/10 ($59/Month Ongoing) @ 8 Networks",
       "url": "https://www.ozbargain.com.au/node/989661",
       "published": "2026-12-19T08:24:33Z",
-      "merchant": "",
-      "category": "Internet",
+      "merchant": "8 Networks",
+      "category": "Mobile",
       "description": "8 Networks is offering an $8 first bill (including sign-up) on two plans as part of its Perth Scorchers partnership: Standard 45GB 5G (mobile): $8 for the first bill including sign-up, then …"
     },
     {
@@ -22,7 +31,7 @@
     },
     {
       "id": "989652",
-      "title": "Macpac Cascade AzTec V2 75L Hiking Pack $220 Delivered / C&C / in-Store (Was $600) @ BCF",
+      "title": "Macpac Cascade AzTec V2 75L Hiking Pack $220 Delivered / C&C / In-Store (Was $600) @ BCF",
       "url": "https://www.ozbargain.com.au/node/989652",
       "published": "2026-12-19T07:47:37Z",
       "merchant": "BCF",
@@ -31,10 +40,10 @@
     },
     {
       "id": "989651",
-      "title": "Scorpion EXO-491 Matt Black Helmet $104.90 Delivered @ Peter Stevens ($299.94 RRP)",
+      "title": "Scorpion EXO-491 Matt Black Helmet $104.90 (RRP $299.94) Delivered @ Peter Stevens",
       "url": "https://www.ozbargain.com.au/node/989651",
       "published": "2026-12-19T07:24:34Z",
-      "merchant": "Peter Stevens ($299.94 RRP)",
+      "merchant": "Peter Stevens",
       "category": "Automotive",
       "description": "Currently on sale for what seems like a decent price. With many sizes available. Listed in the Winter24 catalogue so this is likely a 23-24 production year. Clear visor and drop down sun visor. Not …"
     },
@@ -58,12 +67,12 @@
     },
     {
       "id": "989644",
-      "title": "Oral-B iO Series 3 Clean & Gum Protect Electric Toothbrush, Ice Blue $59.90 (RRP $199) Delivered @ Amazon AU",
+      "title": "Oral-B iO Series 3 Clean & Gum Protect Electric Toothbrush, Ice Blue $69.90 (RRP $199) Delivered @ Amazon AU",
       "url": "https://www.ozbargain.com.au/node/989644",
       "published": "2026-12-19T06:30:42Z",
       "merchant": "Amazon AU",
-      "category": "Health & Beauty",
-      "description": "not ATL but close, but $10 off from ubank makes it ATL. many said series 3 is the sweet spot unless you want bluetooth and other blings Features: For healthier gums in just 1 week remove …"
+      "category": "Electrical & Electronics",
+      "description": "not ATL but close, but 10% off from ubank makes it ATL i think. many said series 3 is the sweet spot unless you want bluetooth and other blings Features: For healthier gums in just 1 week …"
     },
     {
       "id": "989627",
@@ -103,7 +112,7 @@
     },
     {
       "id": "989621",
-      "title": "MONOMOON $14.45 @ Steam",
+      "title": "[PC, Steam] Monomoon $14.45 @ Steam",
       "url": "https://www.ozbargain.com.au/node/989621",
       "published": "2026-12-19T04:46:39Z",
       "merchant": "Steam",
@@ -112,10 +121,10 @@
     },
     {
       "id": "989620",
-      "title": "[Short Dated] Chicken Drumsticks $0.46-$0.53 750g-1kg Eltham: VIC Store @ Woolworths",
+      "title": "[VIC, Short Dated] Chicken Drumsticks $0.46-$0.53 750g-1kg @ Woolworths, Eltham",
       "url": "https://www.ozbargain.com.au/node/989620",
       "published": "2026-12-19T04:36:20Z",
-      "merchant": "Woolworths",
+      "merchant": "Woolworths, Eltham",
       "category": "Groceries",
       "description": "750g-1kg packs, Expiry date: Today About 50 there but going quickly https://i.ibb.co/1YCwXgjT/20261219-151141.jpg Also saw 14x chicken burgers for $1.25 but few …"
     },
@@ -139,7 +148,7 @@
     },
     {
       "id": "989615",
-      "title": "Up to 50% off Skechers Sale (e.g. GO Walk Arch Fit 2.0 $84.99, Max Cushioning Elite 2.0 $79.99) + Delivery ($0 C&C) Skechers AU",
+      "title": "Up to 50% off Skechers (e.g. GO Walk Arch Fit 2.0 $84.99, Max Cushioning Elite 2.0 $79.99) + Delivery ($0 C&C) Skechers AU",
       "url": "https://www.ozbargain.com.au/node/989615",
       "published": "2026-12-19T04:13:47Z",
       "merchant": "",
@@ -193,11 +202,11 @@
     },
     {
       "id": "989606",
-      "title": "Panasonic DP-UB820 $649 C&C / In-Store Only @ JB Hi-Fi",
+      "title": "Panasonic DP-UB820 4K UHD Blu-Ray Player $649 C&C / In-Store Only @ JB Hi-Fi",
       "url": "https://www.ozbargain.com.au/node/989606",
       "published": "2026-12-19T03:05:18Z",
       "merchant": "JB Hi-Fi",
-      "category": "Entertainment",
+      "category": "Electrical & Electronics",
       "description": "Panasonic DP-UB820 $649 @ JB Hi-Fi A few stores still have stock. Click & collect or in-stores only."
     },
     {
@@ -238,7 +247,7 @@
     },
     {
       "id": "989599",
-      "title": "Ubiquiti UniFi UDR7 Dream Router 7 - $479 (Was $519) + Shipping ($0 C&C) @ Umart",
+      "title": "Ubiquiti UniFi UDR7 Dream Router 7 $479 (Was $519) + Shipping ($0 C&C) @ Umart",
       "url": "https://www.ozbargain.com.au/node/989599",
       "published": "2026-12-19T02:10:03Z",
       "merchant": "Umart",
