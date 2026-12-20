@@ -1,22 +1,58 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-20T00:59:41.377320Z",
+  "updatedAt": "2026-12-20T02:33:30.251175Z",
   "items": [
     {
+      "id": "989714",
+      "title": "[PC, Steam] Humble Choice 12 Months Subscription $163.18 @ Humble Bundle",
+      "url": "https://www.ozbargain.com.au/node/989714",
+      "published": "2026-12-20T02:11:00Z",
+      "merchant": "Humble Bundle",
+      "category": "Gaming",
+      "description": "Same as black friday, Humble Bundle have $40US off the price of an annual subscription. Same $AU price as BF too at $163.18. Regular price is $219.95. Runs until 11:59pm on 25th Dec PT."
+    },
+    {
+      "id": "989713",
+      "title": "Gift Cards: 10% off $100 Uber, 10% of $50 Ultimate Students, Her, Baby & Mum, Beauty & Spa, Eats (1 Per Customer) @ Afterpay App",
+      "url": "https://www.ozbargain.com.au/node/989713",
+      "published": "2026-12-20T01:52:58Z",
+      "merchant": "Afterpay App",
+      "category": "Other",
+      "description": "How to use Uber gift cards to pay for past Uber and Uber Eats purchases Gift Card Where is this gift card accepted? (Information sourced from the Ultimate gift card website.) Ultimate …"
+    },
+    {
+      "id": "989712",
+      "title": "[Uber One] $20 off $40 Spend on Grocery Orders @ Uber Eats",
+      "url": "https://www.ozbargain.com.au/node/989712",
+      "published": "2026-12-20T01:06:32Z",
+      "merchant": "Uber Eats",
+      "category": "Groceries",
+      "description": "Opened the Uber Eats app this morning and noticed a new Uber One exclusive offer for grocery orders. Offer: - $20 off a minimum $40 grocery order - Uber One members only - Available at eligible …"
+    },
+    {
+      "id": "989711",
+      "title": "[Switch] Hogwarts Legacy $8.99 (90% off) @ Nintendo eShop",
+      "url": "https://www.ozbargain.com.au/node/989711",
+      "published": "2026-12-20T01:04:45Z",
+      "merchant": "Nintendo eShop",
+      "category": "Gaming",
+      "description": "Hogwarts Legacy for Nintendo Switch down to $8.99 (inc. GST), normally $89.95. 90% off! https://ec.nintendo.com/AU/en/titles/70010000062277 Digital download. Switch 2 compatible. Downloadable …"
+    },
+    {
       "id": "989710",
-      "title": "Toolpro Christmas Advent Calendar 2026 Tool Kit Was $58.99 Now $29 Clearance",
+      "title": "Toolpro Christmas Advent Calendar 2026 Tool Kit $29 (Was $58.99) @ Supercheap Auto",
       "url": "https://www.ozbargain.com.au/node/989710",
       "published": "2026-12-20T00:50:15Z",
-      "merchant": "",
+      "merchant": "Supercheap Auto",
       "category": "Automotive",
       "description": "Countdown is almost over, Advent calender on clearance, great way to get a good deal on a ratchet set perfect for the car etc… Inside are a 3/8 inch drive 72-tooth ratchet handle, metric …"
     },
     {
       "id": "989708",
-      "title": "KinElo Pro: Free 12-Month Subscription for First 500 (Was $22.99) @ Apple App Store (iPhone)",
+      "title": "[iOS] KinElo Pro: Free 12-Month Subscription for The First 500 Users (Was $22.99) @ Apple App Store",
       "url": "https://www.ozbargain.com.au/node/989708",
       "published": "2026-12-20T00:19:06Z",
-      "merchant": "Apple App Store (iPhone)",
+      "merchant": "Apple App Store",
       "category": "Mobile",
       "description": "With the news that The New York Times is buying Letterboxd, some of you may be looking at other film apps. I make KinElo, an iPhone app that ranks the films you've seen by asking you to pick …"
     },
@@ -49,10 +85,10 @@
     },
     {
       "id": "989702",
-      "title": "Dyson Airwrap Origin 647669-01 (Prussian Blue/Rich Copper) $349.98 Delivered (Save $250, Membership Req) @ Costco AU",
+      "title": "Dyson Airwrap Origin 647669-01 (Prussian Blue/Rich Copper) $349.98 Delivered (Save $250) @ Costco (Membership Required)",
       "url": "https://www.ozbargain.com.au/node/989702",
       "published": "2026-12-19T23:08:07Z",
-      "merchant": "Costco AU",
+      "merchant": "Costco (Membership Required)",
       "category": "Electrical & Electronics",
       "description": "Dyson Airwrap Origin 647669-01 (Prussian Blue/Rich Copper) – Item #293964 ​Member-only Hot Buy pricing of $349.98 delivered (Save $250 off Costco's regular price). Valid 17/12/2026 to …"
     },
@@ -67,11 +103,11 @@
     },
     {
       "id": "989698",
-      "title": "Apple iPhone 18 Pro Max 1TB $3,199.99 @ Costco (Membership Required)",
+      "title": "Apple iPhone 18 Pro Max 1TB $3199.99 Delivered @ Costco (Membership Required)",
       "url": "https://www.ozbargain.com.au/node/989698",
       "published": "2026-12-19T22:35:19Z",
       "merchant": "Costco (Membership Required)",
-      "category": "Electrical & Electronics",
+      "category": "Mobile",
       "description": "Extra $200 from already the lowest price for this iPhone model, sale ends tonight. Can try price beat at Officeworks if they have stock but I've checked my area and everywhere is OOS."
     },
     {
@@ -121,7 +157,7 @@
     },
     {
       "id": "989687",
-      "title": "50% Off Blind Boxes + Delivery ($0 C&C/In-Store) @ EB Games",
+      "title": "50% Off Blind Boxes + Delivery ($0 C&C / In-Store) @ EB Games",
       "url": "https://www.ozbargain.com.au/node/989687",
       "published": "2026-12-19T14:03:35Z",
       "merchant": "EB Games",
