@@ -1,10 +1,37 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-20T07:28:10.821703Z",
+  "updatedAt": "2026-12-20T08:26:05.140387Z",
   "items": [
     {
+      "id": "989761",
+      "title": "$4 Colonel Collectibles with $10 Minimum Spend @ KFC (Online/App Order Required)",
+      "url": "https://www.ozbargain.com.au/node/989761",
+      "published": "2026-12-20T08:06:52Z",
+      "merchant": "KFC (Online/App Order Required)",
+      "category": "Dining & Takeaway",
+      "description": "I don't know if this is targeted but you will need to sign in to access this promo. T&C'S Pick up orders only, excludes Delivery. Not everywhere and not forever. Available until 4 …"
+    },
+    {
+      "id": "989760",
+      "title": "[NSW] Sungrow Home Solar Battery 8kw Inverter+30kwh battery $6499 @ Solar Battery & Solar Panel Group",
+      "url": "https://www.ozbargain.com.au/node/989760",
+      "published": "2026-12-20T08:06:16Z",
+      "merchant": "Solar Battery & Solar Panel Group",
+      "category": "Electrical & Electronics",
+      "description": "The Premium Brand Sungrow Solar Battery Offer is back, limited quantty offer for NSW Sydney Area Only. we are offering 8kw inverter +30kwh for only $6499, installed in 1 week before rebate changes. …"
+    },
+    {
+      "id": "989758",
+      "title": "Apple AirTag 4-Pack (2nd Gen) + Bonus HyperX Cloud Mini Headset $119 Delivered @ Hub by Triforce",
+      "url": "https://www.ozbargain.com.au/node/989758",
+      "published": "2026-12-20T07:52:10Z",
+      "merchant": "Hub by Triforce",
+      "category": "Electrical & Electronics",
+      "description": "SKU MFEA4X/A Order by midnight Tuesday 22 December and we'll upgrade you to express shipping, on us. No minimum spend. If you don't want the headset, you may try price matching at …"
+    },
+    {
       "id": "989756",
-      "title": "Reolink Home Hub with 4x Argus 3 Pro Wireless Security System with Wi-Fi Solar $449 + Del ($0 C&C / in-Store) @ Bunnings",
+      "title": "Reolink Home Hub with 4x Argus 3 Pro Wireless Security System with Wi-Fi Solar $449 + Delivery ($0 C&C/In-Store) @ Bunnings",
       "url": "https://www.ozbargain.com.au/node/989756",
       "published": "2026-12-20T07:04:18Z",
       "merchant": "Bunnings",
@@ -31,10 +58,10 @@
     },
     {
       "id": "989744",
-      "title": "[SA] Australia vs New Zealand Test Day 5 $10 Tickets, Children Aged 15 and Under Free (Adelaide Oval) @ Ticketek",
+      "title": "[SA] Australia vs New Zealand Test Day 5 $10 Tickets, Children Aged 15 & Under Free (Adelaide Oval) @ Cricket Australia Ticketek",
       "url": "https://www.ozbargain.com.au/node/989744",
       "published": "2026-12-20T06:15:10Z",
-      "merchant": "Ticketek",
+      "merchant": "Cricket Australia Ticketek",
       "category": "Entertainment",
       "description": "$10 tickets Tickets for Day 5 of the NRMA Insurance Christmas Test are available via Ticketek or at the Adelaide Oval ticket booth tomorrow! Entry will be $10, while tickets for children …"
     },
@@ -49,7 +76,7 @@
     },
     {
       "id": "989734",
-      "title": "Belkin UltraCharge 10,000mAh 45W Power Bank w/ Integrated Cable $49.99 (RRP $89.95) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
+      "title": "Belkin UltraCharge 10,000mAh 45W Power Bank w/ Integrated Cable $49.99 (RRP $89.95) + Delivery ($0 Prime/ $59 Spend) @ Amazon AU",
       "url": "https://www.ozbargain.com.au/node/989734",
       "published": "2026-12-20T05:32:00Z",
       "merchant": "Amazon AU",
@@ -58,7 +85,7 @@
     },
     {
       "id": "989732",
-      "title": "Gaming PC: AMD 9600X, Asus RTX 5060 Ti 16GB, B650M, 32GB RAM, 1TB SSD $2543 | RX 9060XT 16GB $2127 + Del ($0 SYD C&C) @ UMKLOGIX",
+      "title": "Gaming PC: AMD 9600X, Asus RTX 5060 Ti 16GB, B650M, 32GB RAM, 1TB SSD $2543 | RX 9060XT 16GB $2127 + Del ($0 NSW C&C) @ UMKLOGIX",
       "url": "https://www.ozbargain.com.au/node/989732",
       "published": "2026-12-20T05:26:09Z",
       "merchant": "UMKLOGIX",
@@ -94,7 +121,7 @@
     },
     {
       "id": "989727",
-      "title": "Free Express Shipping on Orders over $49 @ Wild Earth",
+      "title": "Free \"WExpress\" Express Shipping on Orders over $49 @ Wild Earth",
       "url": "https://www.ozbargain.com.au/node/989727",
       "published": "2026-12-20T04:30:59Z",
       "merchant": "Wild Earth",
