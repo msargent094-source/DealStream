@@ -1,7 +1,52 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-22T08:11:41.232434Z",
+  "updatedAt": "2026-12-22T09:27:34.621469Z",
   "items": [
+    {
+      "id": "990048",
+      "title": "[VIC] Bananas $25 Per Box (15kg), Milk 3L $0.58, Eggs 800g $3 & More @ Woolworths Millers Junction",
+      "url": "https://www.ozbargain.com.au/node/990048",
+      "published": "2026-12-22T09:12:43Z",
+      "merchant": "Woolworths Millers Junction",
+      "category": "Groceries",
+      "description": "Various fresh items on clearance, milk exp 23rd A dozen or so boxes available, go bananas"
+    },
+    {
+      "id": "990047",
+      "title": "[Switch] Inscryption $7.49 (Was $30) @ Nintendo eShop",
+      "url": "https://www.ozbargain.com.au/node/990047",
+      "published": "2026-12-22T09:09:01Z",
+      "merchant": "Nintendo eShop",
+      "category": "Gaming",
+      "description": "Inscryption is an inky black card-based odyssey that blends the deckbuilding roguelike, escape-room style puzzles, and psychological horror into a blood-laced smoothie. Darker still are the …"
+    },
+    {
+      "id": "990045",
+      "title": "[PC, Steam] Heavy Rain $1.49, Beyond: Two Souls $1.49 @ Steam",
+      "url": "https://www.ozbargain.com.au/node/990045",
+      "published": "2026-12-22T08:59:23Z",
+      "merchant": "Steam",
+      "category": "Gaming",
+      "description": "Heavy Rain Experience a gripping psychological thriller filled with innumerable twists and turns. The hunt is on for a murderer known only as the Origami Killer. Four characters, each following …"
+    },
+    {
+      "id": "990044",
+      "title": "Biwin MS100 128GB C10 U3 V30 microSD Card $23 + Delivery ($0 C&C/In-Store) @ Centre Com",
+      "url": "https://www.ozbargain.com.au/node/990044",
+      "published": "2026-12-22T08:53:43Z",
+      "merchant": "Centre Com",
+      "category": "Computing",
+      "description": "Not the ATL but the price is still pretty good. Not sure about the brand reputation or quality, but since it's locally distributed, it should meet a decent standard. Spec-wise, it's fine …"
+    },
+    {
+      "id": "990043",
+      "title": "$20 off code for Coles next online order with $80 minimum spend (Targeted email) @ Coles",
+      "url": "https://www.ozbargain.com.au/node/990043",
+      "published": "2026-12-22T08:35:59Z",
+      "merchant": "Coles",
+      "category": "Groceries",
+      "description": "Good deal for next grocery run before Christmas dinner. Please check email as each promo code is unique. Happy Christmas!!"
+    },
     {
       "id": "990042",
       "title": "[PS5] Control Resonant - $75 Delivered / C&C / in-Store @ Target",
@@ -13,7 +58,7 @@
     },
     {
       "id": "990040",
-      "title": "Buy Costco Membership Gift Card and Receive a $20 Costco Shop Card @ Costco (Membership Required)",
+      "title": "Bonus $20 Shop Card with Costco Gift Membership: $65/Year Gold, $130/Year Executive in-Store @ Costco (Membership Required)",
       "url": "https://www.ozbargain.com.au/node/990040",
       "published": "2026-12-22T07:55:07Z",
       "merchant": "Costco (Membership Required)",
@@ -22,16 +67,16 @@
     },
     {
       "id": "990039",
-      "title": "Pokemon Legends: Z-A - Nintendo Switch 2 Edition for $49 at Target Online and In-Store",
+      "title": "[Switch 2] Pokemon Legends: Z-A $49 + $8 Delivery ($0 C&C/ in-Store/ OnePass/ $60 Order) @ Target",
       "url": "https://www.ozbargain.com.au/node/990039",
       "published": "2026-12-22T07:43:00Z",
-      "merchant": "",
+      "merchant": "Target",
       "category": "Gaming",
       "description": "Pokemon Legends: Z-A - Nintendo Switch 2 Edition: $49 at Target. Also available at Officeworks. Only applies to the Switch 2 version. The Switch version is $75. Free shipping if you are a OnePass …"
     },
     {
       "id": "990038",
-      "title": "Karcher HD 4/8 Classic Pressure Washer $244.30 C&C @ Repco",
+      "title": "Karcher HD 4/8 Classic Pressure Washer $244.30 + $12 Delivery ($0 C&C) @ Repco",
       "url": "https://www.ozbargain.com.au/node/990038",
       "published": "2026-12-22T07:30:53Z",
       "merchant": "Repco",
@@ -49,7 +94,7 @@
     },
     {
       "id": "990035",
-      "title": "[NSW] Disney’s Moana Live-to-Film Concert with The Sydney Symphony Orchestra $49 (MSRP $179) @ TodayTix",
+      "title": "[NSW] Disney’s Moana Live-to-Film Concert with The Sydney Symphony Orchestra $49 Any Seating @ TodayTix",
       "url": "https://www.ozbargain.com.au/node/990035",
       "published": "2026-12-22T07:12:15Z",
       "merchant": "TodayTix",
