@@ -1,28 +1,46 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-24T08:33:40.293303Z",
+  "updatedAt": "2026-12-24T09:31:18.217571Z",
   "items": [
     {
+      "id": "990327",
+      "title": "25% to 50% off Regular Price Storewide @ Autobarn",
+      "url": "https://www.ozbargain.com.au/node/990327",
+      "published": "2026-12-24T09:10:19Z",
+      "merchant": "Autobarn",
+      "category": "Automotive",
+      "description": "25% to 50% off storewide at Autobarn. Boxing Day offer. % off regular ticketed price. Store stock only, while stocks last. Not to be used in conjunction with any other offer. Excludes GR8 Deal …"
+    },
+    {
+      "id": "990325",
+      "title": "ASUS Zenbook 14 14\" WUXGA OLED Copilot+ AI PC Blue Laptop $1329 (Was $2099) + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
+      "url": "https://www.ozbargain.com.au/node/990325",
+      "published": "2026-12-24T08:43:17Z",
+      "merchant": "JB Hi-Fi",
+      "category": "Computing",
+      "description": "Down to $1329, was $2099 according to JB. Just keep in mind it's a Snapdragon, so some games and older Windows programs might not run. Should be fine for uni or office stuff."
+    },
+    {
       "id": "990323",
-      "title": "INIU 20000mAh Portable Charger, Smaller 45W Fast Charging Travel… $42.72 (RRP $58.99) +Delivery ($0 Prime/$59 Spend) @ Amazon AU",
+      "title": "INIU 20000mAh 45W Power Bank with Built-in USB-C Cable $42.72 + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
       "url": "https://www.ozbargain.com.au/node/990323",
       "published": "2026-12-24T08:31:01Z",
       "merchant": "Amazon AU",
-      "category": "Computing",
+      "category": "Electrical & Electronics",
       "description": "Limited Deal again… Features: 30% Smaller, Effortlessly Portable: Leveraging industry-first TinyCell high-density battery technology, we’ve shrunk 20,000mAh into a frame 30% …"
     },
     {
       "id": "990322",
-      "title": "OxyShred Protein Bars 12 Bars $19.99 ($17.99 Subscribe & Save) + Delivery ($0 with Prime / $59 Spend) @ Amazon AU",
+      "title": "OxyShred Protein Bars 12 Bars $19.99 + Delivery ($0 with Prime / $59 Spend) @ EHPlabs via Amazon AU",
       "url": "https://www.ozbargain.com.au/node/990322",
       "published": "2026-12-24T08:23:56Z",
-      "merchant": "Amazon AU",
-      "category": "Health & Beauty",
-      "description": "OxyShred Protein Bars Low Sugar High Protein – Choc Peanut Caramel 18g Protein Bar 160 Calories 12 Pack White Choc Pistachio and Jam Filled Lamington (no SS) are also available"
+      "merchant": "EHPlabs via Amazon AU",
+      "category": "Groceries",
+      "description": "OxyShred Protein Bars Low Sugar High Protein – Choc Peanut Caramel - $19.99 ($17.99 S&S) - Out of Stock 18g Protein Bar 160 Calories 12 Pack White Choc Pistachio and Jam Filled Lamington (no …"
     },
     {
       "id": "990321",
-      "title": "15% off Sitewide @ Louenhide",
+      "title": "15% off Sitewide + $10 Delivery @ Louenhide",
       "url": "https://www.ozbargain.com.au/node/990321",
       "published": "2026-12-24T08:21:34Z",
       "merchant": "Louenhide",
@@ -40,7 +58,7 @@
     },
     {
       "id": "990318",
-      "title": "[PS5] Assassin's Creed IV: Black Flag Re-Synced $49 + Delivery ($0 Click & Collect) @ Target",
+      "title": "[PS5] Assassin's Creed IV: Black Flag Re-Synced $49 + Delivery ($0 C&C/In-Store/OnePass) @ Target",
       "url": "https://www.ozbargain.com.au/node/990318",
       "published": "2026-12-24T08:05:49Z",
       "merchant": "Target",
@@ -49,12 +67,12 @@
     },
     {
       "id": "990317",
-      "title": "Lexar NQ7A1 2TB M.2 2280 NVMe PCIe 4.0 SSD $329 + Delivery ($0 with Auspost) @ Scorptec",
+      "title": "Lexar NQ7A1 2TB M.2 2280 NVMe PCIe 4.0 SSD $329 Delivered/C&C @ Scorptec",
       "url": "https://www.ozbargain.com.au/node/990317",
       "published": "2026-12-24T08:03:37Z",
       "merchant": "Scorptec",
       "category": "Computing",
-      "description": "Great SLC SSD, 6000MB/s read, 5000MB/s write A little bit slower then NQ790 but more resilient."
+      "description": "Great SLC SSD, 6000MB/s read, 5000MB/s write A little bit slower than NQ790 but more resilient."
     },
     {
       "id": "990316",
