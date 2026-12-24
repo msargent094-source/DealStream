@@ -1,19 +1,127 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-24T03:32:20.801138Z",
+  "updatedAt": "2026-12-24T05:27:27.108085Z",
   "items": [
+    {
+      "id": "990288",
+      "title": "Save $75 for every $500 spent online for IKEA Family members @ IKEA",
+      "url": "https://www.ozbargain.com.au/node/990288",
+      "published": "2026-12-24T05:25:41Z",
+      "merchant": "IKEA",
+      "category": "Home & Garden",
+      "description": "Offer available online only, ends 25 December. Excludes kitchens, BILLY, IKEA gift cards, services and food. Terms, Conditions and Exclusions apply."
+    },
+    {
+      "id": "990287",
+      "title": "Yauhody CAT 8 Ethernet Cable 3m 3-Pack 40Gbps $7.21 (RRP $26.99) + Delivery ($0 with Prime / $59 Spend) @ ly-moon Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/990287",
+      "published": "2026-12-24T05:07:09Z",
+      "merchant": "ly-moon Amazon AU",
+      "category": "Computing",
+      "description": "Really big discount on this Cat8 cable, whose speeds go up to 40Gbps in theory, but in practice no hardware can take advantage of that at the moment. A pack of 3 for $7.21, so $2.40 each is great …"
+    },
+    {
+      "id": "990286",
+      "title": "Dreame L50s Pro Ultra Robot Vacuum Cleaner $988 + Delivery ($0 C&C / in-Store) @ JB Hi-Fi",
+      "url": "https://www.ozbargain.com.au/node/990286",
+      "published": "2026-12-24T05:04:18Z",
+      "merchant": "JB Hi-Fi",
+      "category": "Electrical & Electronics",
+      "description": "Could not find many reviews but GPT says it’s updated version of L50 Ultra. Key Features 30,000Pa Vormax Suction HyperStream Detangling DuoBrush Dual Flex Arm Technology Easy Leap 4cm Obstacle …"
+    },
+    {
+      "id": "990284",
+      "title": "Quilton 2-Ply Hypo-Allergenic Facial Tissue 12 Packs $19.99 ($17.99 S&S) + Delivery ($0 with Prime / $59 Spend) @ Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/990284",
+      "published": "2026-12-24T04:43:22Z",
+      "merchant": "Amazon AU",
+      "category": "Home & Garden",
+      "description": "Not as cheap as the last deal. https://www.ozbargain.com.au/node/983471 Note this is showing up as Amazon's Choice and not a boxing day promotion but I suspect will end on a similar time as it …"
+    },
+    {
+      "id": "990282",
+      "title": "[Switch 2] Yakuza Kiwami 1 $29, Kiwami 2 $34.05 + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/990282",
+      "published": "2026-12-24T04:29:41Z",
+      "merchant": "Amazon AU",
+      "category": "Gaming",
+      "description": "Looks like an equal low on #1 ($29 last deal) & ATL on #2 ($39 last deal or $34.20 eBay plus). #2 Link Note: Games are Game Key Cartridges. If you prefer digital version, they are $23.97 on …"
+    },
+    {
+      "id": "990280",
+      "title": "[VIC] Free Public Transport on Christmas Day & New Year's Eve (Trains, Trams, Buses & V/Line) @ Transport Victoria",
+      "url": "https://www.ozbargain.com.au/node/990280",
+      "published": "2026-12-24T04:27:07Z",
+      "merchant": "Transport Victoria",
+      "category": "Travel",
+      "description": "For those travelling to see family and friends over the festive season, free public transport is back across Victoria on Christmas Day and New Year's Eve. Free Travel Periods Occasion …"
+    },
+    {
+      "id": "990278",
+      "title": "Wuben C3 LED Torch Rechargeable, 1200 Lumens Flashlight $36.79 + Delivery ($0 with Prime/ $59 Spend) @ Wuben Light Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/990278",
+      "published": "2026-12-24T04:11:42Z",
+      "merchant": "Wuben Light Amazon AU",
+      "category": "Electrical & Electronics",
+      "description": "Not the cheapest it has been, but it's a great flashlight at an ok price WUBEN C3 LED Torch Rechargeable, 1200 High Lumens Tactical Flashlight Rechargeable Handheld Torches, Tactical IP68 …"
+    },
+    {
+      "id": "990276",
+      "title": "[Pre Order] Samsung 65\" The Frame (2025) TV QA65LS03FAWXXY + 24\" Odyssey G30H Monitor $854.05 + $49 Delivery @ Samsung EPP Store",
+      "url": "https://www.ozbargain.com.au/node/990276",
+      "published": "2026-12-24T04:04:55Z",
+      "merchant": "Samsung EPP Store",
+      "category": "Electrical & Electronics",
+      "description": "Samsung's The Frame 65\" (2025) has been in and out of stock on pre-order for the last few days as per some prior deals (https://www.ozbargain.com.au/node/989497), and they have just dropped …"
+    },
+    {
+      "id": "990272",
+      "title": "[Prime] Arctic P12 Pro PST 120mm PWM Fan with Splitter 5-Pack $39.20 Delivered @ Arctic HK via Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/990272",
+      "published": "2026-12-24T03:44:39Z",
+      "merchant": "Arctic HK via Amazon AU",
+      "category": "Computing",
+      "description": "P12- $24 https://www.amazon.com.au/ARCTIC-ACFAN00135A-Value-Pack-Pres… P12 Pro PST- HIGH STATIC PRESSURE: Efficient even with resistance – the generated airflow easily penetrates dense …"
+    },
+    {
+      "id": "990270",
+      "title": "Autoglym Super Resin Polish 1L $45 (Was $64) + $12 Delivery ($0 C&C) @ Repco",
+      "url": "https://www.ozbargain.com.au/node/990270",
+      "published": "2026-12-24T03:37:52Z",
+      "merchant": "Repco",
+      "category": "Automotive",
+      "description": "A solid favourite for long time detailers. Same price on Amazon. Apparently Boxing Day pricing will be released tonight, not sure how that affects these specials. A few other Autoglym products on …"
+    },
+    {
+      "id": "990268",
+      "title": "Johnnie Walker Black Label Whisky 700ml $46.95, 2 for $83.90 (MyDan Members) + Del & Service Fees @ Dan Murphy's via Uber Eats",
+      "url": "https://www.ozbargain.com.au/node/990268",
+      "published": "2026-12-24T03:29:18Z",
+      "merchant": "Dan Murphy's via Uber Eats",
+      "category": "Alcohol",
+      "description": "Buy Johnnie Walker Black Label Scotch Whisky 700ml for: - 1 for $46.95 excluding service and delivery fees - 2 for $83.90 excluding service and delivery fees and including $10 discount offer (check …"
+    },
+    {
+      "id": "990267",
+      "title": "OMO Fragrance Free Professional Laundry Liquid 4.2L $17.25 + Delivery ($0 with OnePass/C&C/in-Store) @ Bunnings / Big W in-Store",
+      "url": "https://www.ozbargain.com.au/node/990267",
+      "published": "2026-12-24T03:22:21Z",
+      "merchant": "Bunnings / Big W in-Store",
+      "category": "Home & Garden",
+      "description": "The fragrance free version is now $17.25 as well as the regular, however this one allows click & collect (5 x Flybuys points with OnePass) & delivery (Free delivery with OnePass). Also …"
+    },
     {
       "id": "990265",
       "title": "Cyborg Sport Micronised Creatine Monohydrate Powder 1kg $24.90 + Delivery ($0 with Prime/ $59 Spend) @ Cyborg Sport Amazon AU",
       "url": "https://www.ozbargain.com.au/node/990265",
       "published": "2026-12-24T03:17:54Z",
       "merchant": "Cyborg Sport Amazon AU",
-      "category": "Health & Beauty",
+      "category": "Groceries",
       "description": "OZb's favorite creatine is back on sale. This time, in new packaging. Features: Lab Tested Purity: Lab tested to confirm ingredient identity and quality so you know what you are …"
     },
     {
       "id": "990264",
-      "title": "Eufy S120 Solar Wall Light Security Camera $99 ($94.05 PowerPass) in-store @ Bunnings",
+      "title": "eufy S120 Solar Wall Light Security Camera $99 ($94.05 PowerPass) in-Store @ Bunnings",
       "url": "https://www.ozbargain.com.au/node/990264",
       "published": "2026-12-24T03:15:32Z",
       "merchant": "Bunnings",
@@ -22,7 +130,7 @@
     },
     {
       "id": "990263",
-      "title": "Trilogy Bone Broth Adult Wet Cat Food Farm Raised Chicken 24x85g $49.59 (RRP $61.99) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
+      "title": "Trilogy Bone Broth Adult Wet Cat Food Farm Raised Chicken 24x85g $49.59 ($44.63 S&S) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
       "url": "https://www.ozbargain.com.au/node/990263",
       "published": "2026-12-24T03:11:18Z",
       "merchant": "Amazon AU",
