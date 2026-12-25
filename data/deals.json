@@ -1,22 +1,112 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-25T22:33:37.116744Z",
+  "updatedAt": "2026-12-25T23:25:43.779226Z",
   "items": [
     {
+      "id": "990505",
+      "title": "Motorola Moto Buds+ ANC Wireless Earbuds (Grey or Sand) $65 + Delivery @ JB Hi-Fi",
+      "url": "https://www.ozbargain.com.au/node/990505",
+      "published": "2026-12-25T23:18:25Z",
+      "merchant": "JB Hi-Fi",
+      "category": "Electrical & Electronics",
+      "description": "JB has the original Moto Buds+ for $65 (ticket price $249), while stocks last. Both colours were listed as available online when checked; Sand was marked limited stock. Delivery and collection …"
+    },
+    {
+      "id": "990504",
+      "title": "25% to 30% off 3000+ Movies and TV Shows + $5.95 Delivery ($0 with $80 Order) @ EzyDVD",
+      "url": "https://www.ozbargain.com.au/node/990504",
+      "published": "2026-12-25T23:13:50Z",
+      "merchant": "EzyDVD",
+      "category": "Entertainment",
+      "description": "25% off Boxing Day Sale on new releases across DVD, Blu-ray and 4K. 30% off select 4K UHD titles. Limited time only. While stocks last."
+    },
+    {
+      "id": "990503",
+      "title": "Buy 1, Get 1 Free Selected Blu-Ray and 4K Titles + Delivery ($0 with $120 Order) @ Umbrella Entertainment",
+      "url": "https://www.ozbargain.com.au/node/990503",
+      "published": "2026-12-25T23:07:51Z",
+      "merchant": "Umbrella Entertainment",
+      "category": "Entertainment",
+      "description": "Umbrella Entertainment's Boxing Day sale - Buy 1, Get 1 Free promotion on 225 instock titles PLUS 60% off the Art Attack Terrifier Boxset Excludes Collector's Editions, new releases, …"
+    },
+    {
+      "id": "990502",
+      "title": "Pure Creatine Monohydrate 1KG (Micronized) $23.99 (RRP $59) + Delivery ($0 Prime/ $59 Spend) @ BlackBelt Protein Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/990502",
+      "published": "2026-12-25T23:06:19Z",
+      "merchant": "BlackBelt Protein Amazon AU",
+      "category": "Groceries",
+      "description": "Just got a cart alert this has dropped, cheapest yet for Boxing Day. $1 cheaper than Black Friday and $0.91 cheaper than the previous cheapest $24.90. Creatine Monohydrate is one of the most …"
+    },
+    {
+      "id": "990501",
+      "title": "Buy Any 3 Items (from $9.95 Each), Get 3 Packs of Soft Plastic Prawns Free + $9.95 Delivery ($0 with $60 Order) @ S Tackle",
+      "url": "https://www.ozbargain.com.au/node/990501",
+      "published": "2026-12-25T23:05:18Z",
+      "merchant": "S Tackle",
+      "category": "Sports & Outdoors",
+      "description": "G'day, Tim from S Tackle here. We're a small Gold Coast lure brand. Buy any 3 items on our site and 3 packs of our Tail Dancer 3D prawns drop into your cart free. No code needed. …"
+    },
+    {
+      "id": "990500",
+      "title": "25% off Travel eSIMs: 20GB/30d UK/Italy/Spain/Germany/Greece $20.24, NZ$29.99, 3GB/14d from $7.49 @ Destination Sim",
+      "url": "https://www.ozbargain.com.au/node/990500",
+      "published": "2026-12-25T23:02:53Z",
+      "merchant": "Destination Sim",
+      "category": "Mobile",
+      "description": "25% off 3GB, 10GB and 20GB plans with code BOXING25, until 11:59pm AEDT Thursday 31 Dec (100 uses, one per customer, excludes Unlimited). New 20GB / 30-day plans in AUD (code pre-applied — …"
+    },
+    {
+      "id": "990499",
+      "title": "Bing Lee: 13% Cashback @ ShopBack",
+      "url": "https://www.ozbargain.com.au/node/990499",
+      "published": "2026-12-25T22:57:23Z",
+      "merchant": "ShopBack",
+      "category": "Electrical & Electronics",
+      "description": "Upsized cashback at Bing Lee via ShopBack. Standard exclusions apply. This beats the 10% giftcards at HN and 10% discount at TGG if you’re happy to risk Cashback."
+    },
+    {
+      "id": "990498",
+      "title": "Boxing Day Sale: 30% Off Limited Edition Gesture & Leap, 20% Off Storewide + Free Delivery to VIC & NSW @ Steelcase",
+      "url": "https://www.ozbargain.com.au/node/990498",
+      "published": "2026-12-25T22:54:19Z",
+      "merchant": "Steelcase",
+      "category": "Home & Garden",
+      "description": "Steelcase Boxing Day Sale – Up to 30% Off Selected Chairs Steelcase's Boxing Day Sale is live! Save on premium ergonomic office chairs, including the popular Gesture, Leap, Series 1, Series 2 …"
+    },
+    {
+      "id": "990496",
+      "title": "Skechers Men's Del Retto Ebert Comfortable Slip-On Shoes $59.95 + Shipping (RRP $179.99) @ Brand House Direct",
+      "url": "https://www.ozbargain.com.au/node/990496",
+      "published": "2026-12-25T22:38:04Z",
+      "merchant": "Brand House Direct",
+      "category": "Fashion & Apparel",
+      "description": "Skechers Mens Del Retto Ebert Comfortable Slip On Shoes $59.95 + Shipping (RRP $179.99) @ Brand House Direct https://www.brandhousedirect.com.au/products/skechers-mens-d…"
+    },
+    {
+      "id": "990495",
+      "title": "35% Off Travel 5G eSIMs (Min US$10): 10GB 30d TH ~$10.43, Japan ~$11.92, China ~$12.91, Bali/US/EU ~$13.91 AUD @ UYO eSIM",
+      "url": "https://www.ozbargain.com.au/node/990495",
+      "published": "2026-12-25T22:36:21Z",
+      "merchant": "UYO eSIM",
+      "category": "Mobile",
+      "description": "Hi OzBargain — Boxing Day upgrade from our 30% deal last week, now 35% off on orders over US$10 (~A$15.30) with code OZBOX35 (valid through 31 Dec 2026 or first 100 redemptions). What's new …"
+    },
+    {
       "id": "990493",
-      "title": "LG OLED C6 65\" $2450 with BOXING26 Code",
+      "title": "LG OLED C6 65\" $2441.70 (via Pay Less Bubble) + Delivery ($0 C&C) @ The Good Guys",
       "url": "https://www.ozbargain.com.au/node/990493",
       "published": "2026-12-25T22:30:20Z",
-      "merchant": "",
+      "merchant": "The Good Guys",
       "category": "Electrical & Electronics",
-      "description": "First time posting. Goodguys advertising the 65\" model for $2,733 but if will drop to $2,723 if you hit the price beat button. In the checkout you can then use code BOXING26 and price will drop …"
+      "description": "First time posting. Goodguys advertising the 65\" model for $2,733 but will drop to $2,723 if you hit the price beat button. In the checkout you can then use code BOXING26 and price will drop to …"
     },
     {
       "id": "990491",
-      "title": "Up to 2490 off Stake Super with Referral Code (100pc off)",
+      "title": "Up to 2,490 off Stake Super with Referral Code (100pc off) @ Stake",
       "url": "https://www.ozbargain.com.au/node/990491",
       "published": "2026-12-25T22:25:17Z",
-      "merchant": "",
+      "merchant": "Stake",
       "category": "Financial",
       "description": "Stake Super are running a promotion where if you use the referral code you and the referee get up to 2490 off depending on the plan. That is 100 percent off! I have added my referral code to the …"
     },
@@ -31,7 +121,7 @@
     },
     {
       "id": "990489",
-      "title": "TCL 75\" C7L Premium SQD-Mini LED $1470 (via Pay Less Button) + Delivery ($0 C&C) @ The Good Guys",
+      "title": "TCL 75\" C7L Premium SQD-Mini LED $1470 (via Pay Less Button) + Free Delivery (Within 30km of Store) @ The Good Guys",
       "url": "https://www.ozbargain.com.au/node/990489",
       "published": "2026-12-25T22:18:56Z",
       "merchant": "The Good Guys",
@@ -76,16 +166,16 @@
     },
     {
       "id": "990484",
-      "title": "50% off Sitewide (Exclusions Apply) + $9.99 Delivery ($0 with $129 Order) @ under Armour",
+      "title": "50% off Sitewide (Exclusions Apply) + $9.99 Delivery ($0 with $129 Order) @ Under Armour",
       "url": "https://www.ozbargain.com.au/node/990484",
       "published": "2026-12-25T21:58:35Z",
-      "merchant": "under Armour",
+      "merchant": "Under Armour",
       "category": "Fashion & Apparel",
       "description": "ONE DAY ONLY! Applicable on products as indicated. No code needed. Prices as marked. Exclusions apply on selected new arrivals, footwear, apparel and teamwear collections. While stocks last. Ends …"
     },
     {
       "id": "990483",
-      "title": "Palit GeForce RTX 5070 Ti GamingPro-S 16GB GDDR7 Graphics Card $1899 + Free Shipping @ Shopping Express",
+      "title": "Palit GeForce RTX 5070 Ti GamingPro-S 16GB GDDR7 Graphics Card $1,899 + Free Shipping @ Shopping Express",
       "url": "https://www.ozbargain.com.au/node/990483",
       "published": "2026-12-25T21:57:13Z",
       "merchant": "Shopping Express",
@@ -94,7 +184,7 @@
     },
     {
       "id": "990482",
-      "title": "[iOS, Android, Web] Momentum Premium: 50 Lifetime + 12 Months Free (LIFETIME50/NEWYEAR12) (Usually $49.99/yr) @ Momentum",
+      "title": "[iOS, Android, Web] Momentum Premium: Lifetime (Limit of 50, OOS) 12 Months (Limit of 100) Free (Usually $49.99/yr) @ Momentum",
       "url": "https://www.ozbargain.com.au/node/990482",
       "published": "2026-12-25T21:56:35Z",
       "merchant": "Momentum",
@@ -103,7 +193,7 @@
     },
     {
       "id": "990481",
-      "title": "TCL 85C8L $2,589.30 @ The Good Guys",
+      "title": "TCL 85C8L 85\" Mini LED Google TV $2580.30 (via Pay Less Button) + Free Delivery (within 30km of Store) @ The Good Guys",
       "url": "https://www.ozbargain.com.au/node/990481",
       "published": "2026-12-25T21:55:38Z",
       "merchant": "The Good Guys",
@@ -148,12 +238,12 @@
     },
     {
       "id": "990475",
-      "title": "50% off SunDust Bio Glitter SPF50 Sunscreen: 10x 100ml $64.98 Delivered, 25% off Everything Else @ SunDust",
+      "title": "50% off Bio Glitter SPF50 Sunscreen: 3x 100ml $27.48 + $9.50 Delivery, 10x $64.98 Delivered, 25% off Everything Else @ SunDust",
       "url": "https://www.ozbargain.com.au/node/990475",
       "published": "2026-12-25T21:21:27Z",
       "merchant": "SunDust",
       "category": "Health & Beauty",
-      "description": "Hi all, I'm one of the two owners of SunDust, a small WA business. Bio Glitter is our SPF50 zinc and titanium sunscreen with real sparkle in it. You might remember it from Shark Tank Australia …"
+      "description": "Bio Glitter is our SPF50 zinc and titanium sunscreen with real sparkle in it. You might remember it from Shark Tank Australia in 2023. Special OzBargain code OZB50: it's half price until 10 …"
     },
     {
       "id": "990474",
