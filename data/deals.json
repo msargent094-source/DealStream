@@ -1,13 +1,112 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-26T01:32:04.737944Z",
+  "updatedAt": "2026-12-26T02:32:30.488953Z",
   "items": [
     {
+      "id": "990555",
+      "title": "Western Digital WD Red Plus 4TB 3.5\" SATA III NAS Hard Drive $176.28 (RRP $319.44) Delivered @ Amazon US via AU",
+      "url": "https://www.ozbargain.com.au/node/990555",
+      "published": "2026-12-26T02:15:50Z",
+      "merchant": "Amazon US via AU",
+      "category": "Computing",
+      "description": "Features: Available in capacities ranging from 1-14TB(1) with support for up to 8 bays | (1) 1MB = 1 million bytes, 1GB = 1 billion bytes, and 1TB = 1 trillion bytes. Actual user capacity …"
+    },
+    {
+      "id": "990553",
+      "title": "Dyson Cyclone V10 Stick Vacuum $349 Delivered @ Kmart",
+      "url": "https://www.ozbargain.com.au/node/990553",
+      "published": "2026-12-26T02:03:55Z",
+      "merchant": "Kmart",
+      "category": "Electrical & Electronics",
+      "description": "$50 cheaper than this deal: https://www.ozbargain.com.au/node/987754 Blah blah blah - The body of your deal is too short. You need at least 10 words."
+    },
+    {
+      "id": "990551",
+      "title": "Yeo's Winter Melon Tea Drink 6 Teatrapacks, 1500 Ml, Melon $3.75 (s&s $3.37) + Delivery ($0 with Prime/ $59 Spend) @ Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/990551",
+      "published": "2026-12-26T02:00:19Z",
+      "merchant": "Amazon AU",
+      "category": "Groceries",
+      "description": "Also if you are interested Hengshun Pure Sesame Oil, 150 ml $3.47 ($3.12) https://www.amazon.com.au/dp/B019P5RK3A? And extra special Boxing Day is back Coles - Ferrero Rocher Diamond Gift Chocolate …"
+    },
+    {
+      "id": "990550",
+      "title": "30% off Sitewide - Stainless Steel Lunchboxes, Drink Bottles, Baby Bottles & More @ Little Steelware",
+      "url": "https://www.ozbargain.com.au/node/990550",
+      "published": "2026-12-26T01:59:37Z",
+      "merchant": "Little Steelware",
+      "category": "Toys & Kids",
+      "description": "Little Steelware is offering 30% off sitewide for 72 hours only as part of our Boxing Day sale! We're an Australian-owned small business specialising in premium stainless steel essentials for …"
+    },
+    {
+      "id": "990549",
+      "title": "DJI ROMO A $688 + Free Cleaning Solution (RRP $1899) @ D1 Store",
+      "url": "https://www.ozbargain.com.au/node/990549",
+      "published": "2026-12-26T01:57:37Z",
+      "merchant": "D1 Store",
+      "category": "Electrical & Electronics",
+      "description": "Afternoon all, Dan from D1 here. We're running a one-day Boxing Day deal on the DJI Romo A: $688 delivered. The Romo A is similar to the Romo P in that the robot itself is transparent, but the …"
+    },
+    {
+      "id": "990547",
+      "title": "Bonus $334 Dune Dual Battery Kit with $299 Dune Slimline 100Ah Battery Purchase - Anaconda",
+      "url": "https://www.ozbargain.com.au/node/990547",
+      "published": "2026-12-26T01:52:57Z",
+      "merchant": "",
+      "category": "Automotive",
+      "description": "Great value deal, Lithium battery doesn't really fluctuate much so this is a great offer. Have already got a few of the Dune products and they've been flawless. Purchase - …"
+    },
+    {
+      "id": "990546",
+      "title": "$5 Selected Menu Meals for IKEA Family Members Every Friday @ Participating IKEA Stores",
+      "url": "https://www.ozbargain.com.au/node/990546",
+      "published": "2026-12-26T01:51:24Z",
+      "merchant": "Participating IKEA Stores",
+      "category": "Dining & Takeaway",
+      "description": "Selected Menu Meals a. 8-piece Swedish meatball meal* b. 8-piece Plant ball meal* c. 8-piece Falafel ball meal* d. 8-piece Fish ball meal* e. Regular breakfast** f. Regular vegetarian …"
+    },
+    {
+      "id": "990545",
+      "title": "Cancer Council SPF50+ Sunscreen Sale (Up to 61% Off): From $2.48, 1L Pumps from $15.30 + Del ($0 Prime/$59) @ Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/990545",
+      "published": "2026-12-26T01:50:15Z",
+      "merchant": "Amazon AU",
+      "category": "Health & Beauty",
+      "description": "Amazon Australia has heavily discounted a broad range of Cancer Council sunscreens by up to 61% off RRP—great timing to stock up for the rest of summer. There are solid savings across travel, …"
+    },
+    {
+      "id": "990544",
+      "title": "10% off Umbrellas Storewide: Bayview 2x3m $161.10, Como Timber 2.7m $201.69 & More + Delivery @ Shade Australia",
+      "url": "https://www.ozbargain.com.au/node/990544",
+      "published": "2026-12-26T01:47:35Z",
+      "merchant": "Shade Australia",
+      "category": "Home & Garden",
+      "description": "10% off storewide with code BOXING10, ends Monday 28 December. Custom products, seconds and clearance are excluded. Prices with the code applied: Bayview 2x3m Rectangular, French Grey: $161.10 …"
+    },
+    {
+      "id": "990543",
+      "title": "Amazon Fire TV Stick 4K Max $59 (RRP $149) Delivered @ Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/990543",
+      "published": "2026-12-26T01:43:31Z",
+      "merchant": "Amazon AU",
+      "category": "Electrical & Electronics",
+      "description": "Features: ELEVATE YOUR ENTERTAINMENT EXPERIENCE - With a powerful 2.0 GHz quad-core processor for lightning-fast app starts and fluid navigation and 16GB of storage for even more apps, …"
+    },
+    {
+      "id": "990542",
+      "title": "Free $0.26 Cashback for Hotel Click at Trivago (1 Transaction Every 7 Days Per Member) @ TopCashback AU",
+      "url": "https://www.ozbargain.com.au/node/990542",
+      "published": "2026-12-26T01:41:33Z",
+      "merchant": "TopCashback AU",
+      "category": "Travel",
+      "description": "Merry Boxing Day! 🎁 A quick reminder for you Trivago Click Hunters! For those of you that missed out on the $0.30 upsize from the other day, the click rate has been changed from $0.10 to …"
+    },
+    {
       "id": "990539",
-      "title": "Resmed CPAP Airsense Autoset 10 ($943.20) and Airsense 11 Autoset ($1299.60) with Boxing Day Sale + 10% discount for new users",
+      "title": "10% off First Orders: Resmed CPAP Airsense Autoset 10 $943.20, Airsense 11 Autoset $1299.60 Shipped @ CPAP Direct",
       "url": "https://www.ozbargain.com.au/node/990539",
       "published": "2026-12-26T01:23:08Z",
-      "merchant": "",
+      "merchant": "CPAP Direct",
       "category": "Health & Beauty",
       "description": "Seems like a good deal if you’re on the hunt for a CPAP machine. Resmed CPAP Airsense Autoset 10 ($943.20) and Airsense 11 Autoset ($1299.60) with Boxing Day Sale + 10% discount for new …"
     },
@@ -31,7 +130,7 @@
     },
     {
       "id": "990535",
-      "title": "No-Pull Dog Harness Packs $37.95 (Was $111), Collar Packs $29.95 (Was $96) @ Poquito Pets",
+      "title": "No-Pull Dog Harness Packs $37.95 (Was $111), Collar Packs $29.95 (Was $96) + $9.95 Delivery ($0 with $99 Order) @ Poquito Pets",
       "url": "https://www.ozbargain.com.au/node/990535",
       "published": "2026-12-26T01:11:13Z",
       "merchant": "Poquito Pets",
@@ -58,12 +157,12 @@
     },
     {
       "id": "990532",
-      "title": "Dewalt 18V XR 5.0/6.0Ah 2-Piece Premium Combo Kit (DCK2201P1T1-XE) $512 (Was $640) + Instant Bonus 18V Blower @ Bunnings",
+      "title": "DeWalt 18V XR 5.0/6.0Ah 2-Piece Premium Combo Kit (DCK2201P1T1-XE) $512 (Was $640) + Instant Bonus 18V Blower @ Bunnings",
       "url": "https://www.ozbargain.com.au/node/990532",
       "published": "2026-12-26T01:03:41Z",
       "merchant": "Bunnings",
       "category": "Home & Garden",
-      "description": "$128 off the usual $640 price, plus an instant in-store bonus 18V XR Brushless Axial Blower (DCMBL562N-XE, normally $215 at Bunnings / $249 at tool stores). Not quite the $495 bare kit ATL from last …"
+      "description": "$128 off the usual $640 price, plus an instant in-store bonus 18V XR Brushless Axial Blower (DCMBL562N-XE, normally $215 at Bunnings / $249 at tool stores). Not quite the $486 Black Friday price …"
     },
     {
       "id": "990531",
@@ -81,7 +180,7 @@
       "published": "2026-12-26T00:46:25Z",
       "merchant": "Dan Murphy's",
       "category": "Alcohol",
-      "description": "Jim Beam 700ml (White Bottle) pick-up from Dan Murphy's for $43.90. EDIT: PLEASE CHECK HERE https://www.ozbargain.com.au/node/990452 FOR THE 25% OFF DEAL FOR SHOPBACK AT BWS (MUCH CHEAPER - SEE …"
+      "description": "Jim Beam 700ml (White Bottle) pick-up from Dan Murphy's for $43.90. EDIT: PLEASE CHECK HERE https://www.ozbargain.com.au/node/990452 FOR THE SHOPBACK 25% OFF AT BWS DEAL (thanks and credit to …"
     },
     {
       "id": "990526",
@@ -94,7 +193,7 @@
     },
     {
       "id": "990525",
-      "title": "Virgin Australia: Dom from $75 O/W, MEL/OOL to Bali & MEL to Queenstown $465 Return, BNE-Vanuatu $475 @ Beat That Flight",
+      "title": "Virgin Australia: Dom from $75 O/W SYD↔BNK, MEL/OOL to Bali & MEL to Queenstown $465 Return, BNE-Vanuatu $475 @ Beat That Flight",
       "url": "https://www.ozbargain.com.au/node/990525",
       "published": "2026-12-26T00:34:56Z",
       "merchant": "Beat That Flight",
