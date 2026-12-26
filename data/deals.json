@@ -1,7 +1,88 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-26T02:32:30.488953Z",
+  "updatedAt": "2026-12-26T03:19:28.955206Z",
   "items": [
+    {
+      "id": "990570",
+      "title": "Jackery Saga 100w Solar Panel $179 + Shipping ($0 with OnePass / In-Store Pickup) @ Bunnings Warehouse",
+      "url": "https://www.ozbargain.com.au/node/990570",
+      "published": "2026-12-26T03:18:03Z",
+      "merchant": "Bunnings Warehouse",
+      "category": "Electrical & Electronics",
+      "description": "Seems far cheaper than other stores, BCF sells it for $380, Harvey Norman for $429, $399 from Total Tools (price match possible) Credit to BargainRadar where I spotted it Item num: …"
+    },
+    {
+      "id": "990567",
+      "title": "Alienware AW3226Q 32\" 4K 165hz OLED Gaming Monitor $993.60 + Delivery @ The Good Guys",
+      "url": "https://www.ozbargain.com.au/node/990567",
+      "published": "2026-12-26T03:13:14Z",
+      "merchant": "The Good Guys",
+      "category": "Computing",
+      "description": "Stack with discounted GC via Shopback/other - shipping in Sydney metro (by 31 December) was $13. First press pay less (blue button on bottom right), then once that price is added to cart apply …"
+    },
+    {
+      "id": "990565",
+      "title": "Tempur Pillows from $80.10 (ErgoPlus Medium $148.50, Large $157.50) + Delivery ($0 C&C) @ Harvey Norman",
+      "url": "https://www.ozbargain.com.au/node/990565",
+      "published": "2026-12-26T03:11:58Z",
+      "merchant": "Harvey Norman",
+      "category": "Home & Garden",
+      "description": "If you want to upgrade to the Rolls-Royce of pillows, Harvey Norman has a good selection of TEMPUR pillows discounted for Boxing Day. Apply code EXTRA10 at checkout for a further 10% off the …"
+    },
+    {
+      "id": "990561",
+      "title": "[Switch] New Super Lucky’s Tale $4.50 @ Nintendo eShop",
+      "url": "https://www.ozbargain.com.au/node/990561",
+      "published": "2026-12-26T03:01:33Z",
+      "merchant": "Nintendo eShop",
+      "category": "Gaming",
+      "description": "This video game is at an ATL price of $4.50 as per Deku Deals. There is a demo available to download to try out the game."
+    },
+    {
+      "id": "990560",
+      "title": "Haier 509L French Door Refrigerator $871.20 (via Pay Less Button) + Delivery ($0 C&C) @ The Good Guys",
+      "url": "https://www.ozbargain.com.au/node/990560",
+      "published": "2026-12-26T02:59:56Z",
+      "merchant": "The Good Guys",
+      "category": "Electrical & Electronics",
+      "description": "At $988 it is slightly cheaper than BF price ($996 at JB according to Bargain Radar, it also dropped to $988 at JB now) + an extra $20 off @ TGG with price beat button + extra 10% off BOXING26 code = …"
+    },
+    {
+      "id": "990559",
+      "title": "[WA] Up to $150 rebate (Max 5 Native Trees) Per Person via Treebate @ ServiceWa App",
+      "url": "https://www.ozbargain.com.au/node/990559",
+      "published": "2026-12-26T02:54:09Z",
+      "merchant": "ServiceWa App",
+      "category": "Home & Garden",
+      "description": "WA government updated the offer. $150 per resident, for up to 5 native trees. I just cleaned local bunnings out of finger limes ($73 each)… Don't need the app, it's just quicker. …"
+    },
+    {
+      "id": "990558",
+      "title": "Tanqueray No. Ten Batch Distilled Gin 700mL (47.3% ABV) $69 (Member Offer, Was $91.99) + Delivery ($0 C&C) @ Dan Murphy's",
+      "url": "https://www.ozbargain.com.au/node/990558",
+      "published": "2026-12-26T02:33:59Z",
+      "merchant": "Dan Murphy's",
+      "category": "Alcohol",
+      "description": "Dans has Tanqueray No. Ten 700mL down to $69 on a free My Dans member offer from the usual $91.99 shelf price, and it is showing in stock for free click and collect nationwide and delivery across …"
+    },
+    {
+      "id": "990557",
+      "title": "Jetstar: O/W SYD-Byron Bay $44, PER-Bali $139, BNE-NTL $62, MEL-Uluru $119 & More @ IWantThatFlight",
+      "url": "https://www.ozbargain.com.au/node/990557",
+      "published": "2026-12-26T02:33:49Z",
+      "merchant": "IWantThatFlight",
+      "category": "Travel",
+      "description": "Jetstar is having an \"After Christmas Sale\" with flights from $44 one way. Click the route links below for a full calendar of dates with prices. Prices listed include under-seat …"
+    },
+    {
+      "id": "990556",
+      "title": "Further 20% off Clearance Items (E.g. Abzorb Fr $80, + Delivery/$0 Member) @ New Balance",
+      "url": "https://www.ozbargain.com.au/node/990556",
+      "published": "2026-12-26T02:32:19Z",
+      "merchant": "New Balance",
+      "category": "Fashion & Apparel",
+      "description": "Discounts apply in check-out. No Change of mind returns allowed. Further 20% off for clearance items while stocks last at New Balance. Terms: Available Online only. Take a further 20% off is valid …"
+    },
     {
       "id": "990555",
       "title": "Western Digital WD Red Plus 4TB 3.5\" SATA III NAS Hard Drive $176.28 (RRP $319.44) Delivered @ Amazon US via AU",
@@ -40,7 +121,7 @@
     },
     {
       "id": "990549",
-      "title": "DJI ROMO A $688 + Free Cleaning Solution (RRP $1899) @ D1 Store",
+      "title": "DJI ROMO A $688 + Free Cleaning Solution (RRP $1,899) @ D1 Store",
       "url": "https://www.ozbargain.com.au/node/990549",
       "published": "2026-12-26T01:57:37Z",
       "merchant": "D1 Store",
@@ -49,10 +130,10 @@
     },
     {
       "id": "990547",
-      "title": "Bonus $334 Dune Dual Battery Kit with $299 Dune Slimline 100Ah Battery Purchase - Anaconda",
+      "title": "Dune 4WD 12V 100Ah LiFePO4 100Ah Battery (+ Bonus DC Dual Battery System Kit valued $334) $299 + Shipping ($0 C&C) @ Anaconda",
       "url": "https://www.ozbargain.com.au/node/990547",
       "published": "2026-12-26T01:52:57Z",
-      "merchant": "",
+      "merchant": "Anaconda",
       "category": "Automotive",
       "description": "Great value deal, Lithium battery doesn't really fluctuate much so this is a great offer. Have already got a few of the Dune products and they've been flawless. Purchase - …"
     },
@@ -108,7 +189,7 @@
       "published": "2026-12-26T01:23:08Z",
       "merchant": "CPAP Direct",
       "category": "Health & Beauty",
-      "description": "Seems like a good deal if you’re on the hunt for a CPAP machine. Resmed CPAP Airsense Autoset 10 ($943.20) and Airsense 11 Autoset ($1299.60) with Boxing Day Sale + 10% discount for new …"
+      "description": "Discount is applicable for first-time orders or new customers. Seems like a good deal if you’re on the hunt for a CPAP machine. Resmed CPAP Airsense Autoset 10 ($943.20) and Airsense 11 Autoset …"
     },
     {
       "id": "990538",
