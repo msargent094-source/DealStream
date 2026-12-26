@@ -1,13 +1,22 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-26T19:25:31.259049Z",
+  "updatedAt": "2026-12-26T20:20:40.450737Z",
   "items": [
     {
+      "id": "990703",
+      "title": "[RAC] Bambu Lab P2S Combo $898.20, A1 $349.20, X2D Combo $1,168.20, H2D $2,113.20, AMS 2 Pro $358.20 + Delivery @ Retravision",
+      "url": "https://www.ozbargain.com.au/node/990703",
+      "published": "2026-12-26T20:10:55Z",
+      "merchant": "Retravision",
+      "category": "Electrical & Electronics",
+      "description": "Repeat of previous 10% over $500 spend offer. Don't forget to look for your membership card for the extra 5% Can't wait until we have some stores listing P3C & H3C! 3D Printers – …"
+    },
+    {
       "id": "990702",
-      "title": "Cardo Packtalk Pro $522.42 (RRP $869.95) Delivered @ Amazon UK Store Amazon",
+      "title": "Cardo Packtalk Pro $522.42 (RRP $869.95) Delivered @ Amazon UK via Amazon AU",
       "url": "https://www.ozbargain.com.au/node/990702",
       "published": "2026-12-26T16:03:19Z",
-      "merchant": "Amazon UK Store Amazon",
+      "merchant": "Amazon UK via Amazon AU",
       "category": "Automotive",
       "description": "Very good price considering most retailers are asking $700-800, and seems to stay pretty consistent year-round. Features: Crash Detection. Silently watching over you when you need it the …"
     },
@@ -31,7 +40,7 @@
     },
     {
       "id": "990698",
-      "title": "FiiO K17 Desktop DAC and Headphone Amplifier (Colour: Silver) $1,199 @ Addicted To Audio",
+      "title": "FiiO K17 Desktop DAC and Headphone Amplifier (Colour: Silver) $1,199 + Delivery @ Addicted To Audio",
       "url": "https://www.ozbargain.com.au/node/990698",
       "published": "2026-12-26T15:11:50Z",
       "merchant": "Addicted To Audio",
@@ -94,7 +103,7 @@
     },
     {
       "id": "990691",
-      "title": "DJI Osmo Pocket 4 Creator Combo $745.30 ($887 Advertised) @ The Good Guys",
+      "title": "DJI Osmo Pocket 4 Creator Combo $780.30 (via Pay Less Button + Code) + Delivery/C&C @ The Good Guys",
       "url": "https://www.ozbargain.com.au/node/990691",
       "published": "2026-12-26T13:31:38Z",
       "merchant": "The Good Guys",
@@ -166,7 +175,7 @@
     },
     {
       "id": "990682",
-      "title": "20% (12.5% + 7.5%) La Sportiva Climbing Shoes @ K2 Base Camp",
+      "title": "12.5% off La Sportiva Climbing Shoes + Further 7.5% off with Code @ K2 Base Camp",
       "url": "https://www.ozbargain.com.au/node/990682",
       "published": "2026-12-26T11:58:30Z",
       "merchant": "K2 Base Camp",
@@ -193,7 +202,7 @@
     },
     {
       "id": "990678",
-      "title": "2x Spinifex Blowmould 5ft Folding Camping Tables (Granite) $99 Pickup or + Delivery @ Anaconda",
+      "title": "2x Spinifex Blowmould 5ft Folding Camping Tables (Granite) $99 + Delivery ($0 C&C) @ Anaconda",
       "url": "https://www.ozbargain.com.au/node/990678",
       "published": "2026-12-26T11:29:32Z",
       "merchant": "Anaconda",
@@ -229,10 +238,10 @@
     },
     {
       "id": "990671",
-      "title": "49\" Odyssey OLED G95SD Curved DQHD Gaming Monitor $1,249.50 at Samsung Government Portal with BOOST12",
+      "title": "49\" Odyssey OLED G95SD Curved DQHD Gaming Monitor $1,249.50 + Delivery @ Samsung Government Portal",
       "url": "https://www.ozbargain.com.au/node/990671",
       "published": "2026-12-26T10:47:26Z",
-      "merchant": "",
+      "merchant": "Samsung Government Portal",
       "category": "Computing",
       "description": "This seems like a great deal on a huge OLED monitor. 50% off RRP plus an extra $100 with the BOOST12 discount code. Get an extra 5% off if it is your first order through the portal."
     },
@@ -247,7 +256,7 @@
     },
     {
       "id": "990668",
-      "title": "Westinghouse 609L Quad Door Fridge Matte Black (WQE6170BB) $1,895.40 (via Pay Less with Price Beat + Code) @ The Good Guys",
+      "title": "Westinghouse 609L Quad Door Fridge Matte Black $1,895.40 (via Pay Less with Price Beat + Code) + Delivery/C&C @ The Good Guys",
       "url": "https://www.ozbargain.com.au/node/990668",
       "published": "2026-12-26T10:35:18Z",
       "merchant": "The Good Guys",
@@ -256,10 +265,10 @@
     },
     {
       "id": "990666",
-      "title": "23.5% (15% + 10%) Sitewide Excluding Batteries @ STIHL Australia",
+      "title": "15% off Sitewide (Excludes Batteries) + Further 10% off with Newsletter Signup @ STIHL",
       "url": "https://www.ozbargain.com.au/node/990666",
       "published": "2026-12-26T10:02:54Z",
-      "merchant": "STIHL Australia",
+      "merchant": "STIHL",
       "category": "Home & Garden",
       "description": "Hi All, First time posting, apologies if anything isn't quite right. STIHL Australia are running a 15% off deal which stacks with a 10% Newsletter sign up bonus. To get the 10% discount …"
     },
