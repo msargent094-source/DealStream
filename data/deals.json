@@ -1,7 +1,43 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-27T02:26:10.843958Z",
+  "updatedAt": "2026-12-27T03:10:28.396930Z",
   "items": [
+    {
+      "id": "990738",
+      "title": "Save $20 on $100 Spend @ ALDI via DoorDash",
+      "url": "https://www.ozbargain.com.au/node/990738",
+      "published": "2026-12-27T03:03:35Z",
+      "merchant": "ALDI via DoorDash",
+      "category": "Groceries",
+      "description": "$20 off orders $100+. Use code: ALDISORTED20. Today only. Combine with a gift card to save more - https://www.ozbargain.com.au/node/973890 or https://www.ozbargain.com.au/node/989579."
+    },
+    {
+      "id": "990736",
+      "title": "[PC, Steam] Wingspan $2.99 @ Steam",
+      "url": "https://www.ozbargain.com.au/node/990736",
+      "published": "2026-12-27T02:58:17Z",
+      "merchant": "Steam",
+      "category": "Gaming",
+      "description": "About This Game Wingspan - Relaxing Strategy Card Game About Birds for 1 to 5 players. The officially licensed digital adaptation of Wingspan, the winner of the prestigious 2019 Kennerspiel des …"
+    },
+    {
+      "id": "990735",
+      "title": "$50 Cashback + 5.75% p.a. on up to $100k (3 Months of Criteria) - Boss Saver @ BCU, Savvy Saver @ P&N Bank",
+      "url": "https://www.ozbargain.com.au/node/990735",
+      "published": "2026-12-27T02:58:01Z",
+      "merchant": "P&N Bank",
+      "category": "Financial",
+      "description": "BCU Bank and P&N Bank are running similar $50 cashback promotions for new savings accounts. Both currently advertise 5.75% p.a. variable interest on balances up to $100,000 when monthly …"
+    },
+    {
+      "id": "990734",
+      "title": "Canon PowerShot V1 Digital Compact Camera $1094 ($894 after Canon Cash back) + Free Bonus $109 Gift Card @ Harvey Norman",
+      "url": "https://www.ozbargain.com.au/node/990734",
+      "published": "2026-12-27T02:51:36Z",
+      "merchant": "Harvey Norman",
+      "category": "Electrical & Electronics",
+      "description": "$894 after Canon Cash back + free $109.4 Gift card to use or giveaway. You could use towards battery or other accessories. effectively saves more money than ATL of $888 and buying accessories …"
+    },
     {
       "id": "990730",
       "title": "Yamaha RX300A 5.2 Channel AV Receiver $488 (RRP $799) & Free Delivery @ WestCoast Hifi",
