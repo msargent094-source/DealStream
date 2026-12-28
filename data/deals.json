@@ -1,13 +1,31 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-28T10:31:16.135939Z",
+  "updatedAt": "2026-12-28T11:24:16.623517Z",
   "items": [
     {
+      "id": "990917",
+      "title": "Extra 5% off Selected Items + Delivery ($0 C&C/ in-Store) @ digiDirect",
+      "url": "https://www.ozbargain.com.au/node/990917",
+      "published": "2026-12-28T10:47:34Z",
+      "merchant": "digiDirect",
+      "category": "Electrical & Electronics",
+      "description": "digiDirect is offering an extra 5% off selected in-stock items on top of their existing Boxing Day deals. Use coupon code BYE26 at checkout. Available both online and in-store. Offer ends …"
+    },
+    {
+      "id": "990916",
+      "title": "Ninja Detect Duo Power Blender Pro TB301 $149.99, Shark Steam Pickup 3-in-1 SD200 $299.99 Delivered @ SharkNinja",
+      "url": "https://www.ozbargain.com.au/node/990916",
+      "published": "2026-12-28T10:40:27Z",
+      "merchant": "SharkNinja",
+      "category": "Electrical & Electronics",
+      "description": "SharkNinja has the Ninja Detect Duo Power Blender Pro + Single Serve (TB301, black) for $149.99 delivered, down from $229.99. JB Hi-Fi has it listed at $144 before delivery, but the cashback here …"
+    },
+    {
       "id": "990915",
-      "title": "40% Off Sitewide @ SpendLess Shoes",
+      "title": "40% off Sitewide + Delivery ($0 wih $70 Order/ C&C) @ Spendless Shoes",
       "url": "https://www.ozbargain.com.au/node/990915",
       "published": "2026-12-28T10:00:29Z",
-      "merchant": "SpendLess Shoes",
+      "merchant": "Spendless Shoes",
       "category": "Fashion & Apparel",
       "description": "40% off Sitewide, applied in cart. Free delivery over $70, or free collect in store if you have one near you. Reasonable returns policy. Picked up some Clarks school shoes for the kids next year ."
     },
@@ -85,10 +103,10 @@
     },
     {
       "id": "990894",
-      "title": "Instant Pot Duo Plus 8L 9-in-1 Multi-Cooker $156.64 Delivered @ Amazon AU",
+      "title": "Instant Pot Duo Plus 8L 9-in-1 Multi-Cooker $156.64 Delivered @ Amazon AU (Excl. NT)",
       "url": "https://www.ozbargain.com.au/node/990894",
       "published": "2026-12-28T07:29:04Z",
-      "merchant": "Amazon AU",
+      "merchant": "Amazon AU (Excl. NT)",
       "category": "Electrical & Electronics",
       "description": "Close to historic low, currently cheaper than the 5.7L model @ $159 YOUR NEW GO-TO KITCHEN APPLIANCE - With 8 litre capacity, the Duo Plus 8L serves up to 8 portions, so is the perfect choice for …"
     },
@@ -112,16 +130,16 @@
     },
     {
       "id": "990887",
-      "title": "A Box of 10kg White Seedless Grapes for $9, A Box of 6 Heads of Lettuce for $6.75 @ Woolworths Circa Retail Shop",
+      "title": "[NSW] 10kg White Seedless Grapes $9, 6 Heads of Lettuce $6.75 @ Woolworths (Circa)",
       "url": "https://www.ozbargain.com.au/node/990887",
       "published": "2026-12-28T06:57:20Z",
-      "merchant": "Woolworths Circa Retail Shop",
+      "merchant": "Woolworths (Circa)",
       "category": "Groceries",
       "description": "As per title. A box of 10 kgs. White seedless grapes for $9. A box of 6 heads of lettuce for $6.75. @woolworths Circa"
     },
     {
       "id": "990884",
-      "title": "[Online Only] Lebara $200 Pre-Paid SIM 365 Days Expiry (180GB) $159 @ Lebara",
+      "title": "Lebara $200 Pre-Paid SIM 365 Days Expiry (180GB) $159 Delivered @ Lebara",
       "url": "https://www.ozbargain.com.au/node/990884",
       "published": "2026-12-28T06:44:23Z",
       "merchant": "Lebara",
