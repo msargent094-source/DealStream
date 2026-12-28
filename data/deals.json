@@ -1,7 +1,79 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-28T11:24:16.623517Z",
+  "updatedAt": "2026-12-28T13:27:12.584662Z",
   "items": [
+    {
+      "id": "990932",
+      "title": "Free 90-Day cPanel Web Hosting Trial (2GB, Sydney Server, No Card Required) @ ForgeSite",
+      "url": "https://www.ozbargain.com.au/node/990932",
+      "published": "2026-12-28T13:19:50Z",
+      "merchant": "ForgeSite",
+      "category": "Internet",
+      "description": "I'm the owner. ForgeSite is a new website builder and hosting service run from Adelaide, on a server in Sydney. The site also uses the name ElAccess Website Builder. The free trial is a full …"
+    },
+    {
+      "id": "990931",
+      "title": "ASUS ROG Strix XG27JCG 27\" 5K 180Hz / QHD 330Hz IPS Monitor $999 + Delivery ($0 WA/VIC C&C) @ PLE",
+      "url": "https://www.ozbargain.com.au/node/990931",
+      "published": "2026-12-28T13:19:06Z",
+      "merchant": "PLE",
+      "category": "Computing",
+      "description": "PLE has the ASUS ROG Strix XG27JCG for $999, $600 below its regular $1,599 price. This matches the lowest price recorded by Click Frenzy’s price tracker. Umart currently lists it for …"
+    },
+    {
+      "id": "990928",
+      "title": "Joolz Hub2 Stroller $719.10 (Was $1,099) + Delivery ($0 C&C Where Available) @ Baby Bunting",
+      "url": "https://www.ozbargain.com.au/node/990928",
+      "published": "2026-12-28T12:56:53Z",
+      "merchant": "Baby Bunting",
+      "category": "Toys & Kids",
+      "description": "The Joolz Hub2 stroller is reduced from $1,099 to $799, and qualifies for Baby Bunting’s extra 10% Spend & Save offer on purchases of $750 or more. This brings the price down to $719.10 at …"
+    },
+    {
+      "id": "990926",
+      "title": "Aesop Selected Fragrance 20% Discount. Offer Ends 31 Dec",
+      "url": "https://www.ozbargain.com.au/node/990926",
+      "published": "2026-12-28T12:42:15Z",
+      "merchant": "",
+      "category": "Health & Beauty",
+      "description": "Aesop is currently having a 20% discount on certain fragrance , offer also applies on their website (if you add the item into the cart you’ll see the discount applied) Tacit Marrakech …"
+    },
+    {
+      "id": "990924",
+      "title": "25% off Most Skincare, 30% off Holiday Gift Sets + 18% ShopBack Cashback, Free Delivery over $75 @ Kiehl’s",
+      "url": "https://www.ozbargain.com.au/node/990924",
+      "published": "2026-12-28T12:02:06Z",
+      "merchant": "Kiehl’s",
+      "category": "Health & Beauty",
+      "description": "Kiehl's Australia has 25% off most skincare and 30% off selected holiday gift sets in its Boxing Day sale. Free shipping on orders over $75; three complimentary samples with orders. No coupon …"
+    },
+    {
+      "id": "990923",
+      "title": "[Prime] Philips Baristina Espresso Machine, 16 Bar $303.60 (RRP $599) Delivered @ Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/990923",
+      "published": "2026-12-28T12:02:03Z",
+      "merchant": "Amazon AU",
+      "category": "Home & Garden",
+      "description": "I have been eyeing out these machines for a while and this is the lowest I've seen them advertised anywhere all year. Reviews are mostly good (with a minority of reviews mentioning that these …"
+    },
+    {
+      "id": "990921",
+      "title": "15% off Weber BBQ Range, Weber Family Q+ (Q3100N+) $772 (RRP $909) In-Store @ BCF",
+      "url": "https://www.ozbargain.com.au/node/990921",
+      "published": "2026-12-28T11:53:49Z",
+      "merchant": "BCF",
+      "category": "Home & Garden",
+      "description": "15% off the Weber Q BBQ Range I have two Weber Qs as a favourite brand of mine. Grabbing 15% off across the Q range, including the accessories, is a solid saving since they don't discount …"
+    },
+    {
+      "id": "990919",
+      "title": "Dwarf Lab Dwarf Mini Smart Telescope $538.84 (RRP $709) Delivered @ DWARF LAB Amazon",
+      "url": "https://www.ozbargain.com.au/node/990919",
+      "published": "2026-12-28T11:23:24Z",
+      "merchant": "DWARF LAB Amazon",
+      "category": "Electrical & Electronics",
+      "description": "Cool little telescope lower than Black Friday pricing. Amazon page doesn't mention it's a Boxing day deal Features: 【Pocket Size & Ultra-Lightweight】Weighing only 840g …"
+    },
     {
       "id": "990917",
       "title": "Extra 5% off Selected Items + Delivery ($0 C&C/ in-Store) @ digiDirect",
@@ -13,7 +85,7 @@
     },
     {
       "id": "990916",
-      "title": "Ninja Detect Duo Power Blender Pro TB301 $149.99, Shark Steam Pickup 3-in-1 SD200 $299.99 Delivered @ SharkNinja",
+      "title": "Ninja Detect Duo Power Blender Pro TB301 $149.99, Shark Steam Pickup 3-in-1 Mop SD200 $299.99 Delivered @ SharkNinja",
       "url": "https://www.ozbargain.com.au/node/990916",
       "published": "2026-12-28T10:40:27Z",
       "merchant": "SharkNinja",
@@ -40,7 +112,7 @@
     },
     {
       "id": "990909",
-      "title": "1/2 Price McCain Pub Style Fries or Wedges 750g $3.15, Four'n Twenty Party Pies 24 Pack 1.12kg $8.75 @ Coles",
+      "title": "1/2 Price: McCain Pub Style Fries or Wedges 750g $3.15, Four'n Twenty Party Pies 24 Pack 1.12kg $8.75 @ Coles",
       "url": "https://www.ozbargain.com.au/node/990909",
       "published": "2026-12-28T08:30:43Z",
       "merchant": "Coles",
