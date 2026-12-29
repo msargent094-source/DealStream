@@ -1,19 +1,28 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-29T07:28:26.422654Z",
+  "updatedAt": "2026-12-29T08:26:24.906185Z",
   "items": [
     {
+      "id": "991019",
+      "title": "Spend $150 save 15%, $200 save 20%, $250 save 25% - Online Only @ Supercheap Auto",
+      "url": "https://www.ozbargain.com.au/node/991019",
+      "published": "2026-12-29T08:03:30Z",
+      "merchant": "Supercheap Auto",
+      "category": "Automotive",
+      "description": "Supercheap Auto are dipping their toes into the Spend & Save pool but online only. Discount automatically applied to the cart. Shipping extra or free for click & collect."
+    },
+    {
       "id": "991018",
-      "title": "VIP Membership $19 for 4 Burgers, 1 Per Week at Stax [SA Golden Grove and Prospect]",
+      "title": "[SA] VIP Membership $19 for 4 Burgers, 1 Per Week @ Stax (Golden Grove and Prospect)",
       "url": "https://www.ozbargain.com.au/node/991018",
       "published": "2026-12-29T07:08:41Z",
-      "merchant": "",
+      "merchant": "Stax (Golden Grove and Prospect)",
       "category": "Dining & Takeaway",
       "description": "Great deal at Stax. Their new $49 VIP membership is $19 a month for the first 100 people, then $39 a month after that, for founding members. Available Monday and Tuesday only. You get a choice of …"
     },
     {
       "id": "991017",
-      "title": "Star Fox - Nintendo Switch 2 | $69 (RRP $99.95) Delivered @ Amazon AU",
+      "title": "[Switch 2] Star Fox $69 (RRP $99.95) Delivered @ Amazon AU",
       "url": "https://www.ozbargain.com.au/node/991017",
       "published": "2026-12-29T06:39:42Z",
       "merchant": "Amazon AU",
@@ -58,12 +67,12 @@
     },
     {
       "id": "991012",
-      "title": "Under Armour 195 Basketball $5 + Shipping/Free C&C @ Rebel Sport",
+      "title": "Under Armour 195 Basketball $5 (In-Store Only) @ Rebel",
       "url": "https://www.ozbargain.com.au/node/991012",
       "published": "2026-12-29T06:07:14Z",
-      "merchant": "Rebel Sport",
+      "merchant": "Rebel",
       "category": "Sports & Outdoors",
-      "description": "Sizes 5, 6 and 7 available. Seems to be stock in most stores. Free Click and collect or shipping was $10.99 for me."
+      "description": "Sizes 5, 6 and 7 available. Seems to be stock in most stores. Available in store only."
     },
     {
       "id": "991011",
