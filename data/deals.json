@@ -1,10 +1,73 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-30T06:28:09.678378Z",
+  "updatedAt": "2026-12-30T07:25:50.885555Z",
   "items": [
     {
+      "id": "991116",
+      "title": "[iOS] Free: Cookie Keep Tower Defense Full Game (Was $4.99) @ Apple App Store",
+      "url": "https://www.ozbargain.com.au/node/991116",
+      "published": "2026-12-30T07:17:13Z",
+      "merchant": "Apple App Store",
+      "category": "Gaming",
+      "description": "I made Cookie Keep, a tower defense for iPhone and iPad. The full game is free with this code, for the first 1,000 people. How to get it Install the game for free from the App Store. Open the …"
+    },
+    {
+      "id": "991115",
+      "title": "[iOS] Free Forever: Healthier Swaps in NonTox Cosmetics Scanner (Normally Part of the $9.99/Month Plan) @ Apple App Store",
+      "url": "https://www.ozbargain.com.au/node/991115",
+      "published": "2026-12-30T07:06:18Z",
+      "merchant": "Apple App Store",
+      "category": "Mobile",
+      "description": "I made NonTox, an iPhone app that scans the barcode on a cosmetic or skincare product and gives it a score from 0 to 100, based on EU cosmetics law. It shows which ingredients cost it points and the …"
+    },
+    {
+      "id": "991113",
+      "title": "[SA] Free Public Transport (NYE 5pm to NYD 6am, BBL Cricket 3:30pm) @ Adelaide Metro",
+      "url": "https://www.ozbargain.com.au/node/991113",
+      "published": "2026-12-30T06:31:29Z",
+      "merchant": "Adelaide Metro",
+      "category": "Travel",
+      "description": "31/12/26 from 5pm to 01/01/27 6.00 AM All public transport Free For BBL match goers , free transport starts at 330. Whether you're heading to the beachside fireworks or partying it up in the …"
+    },
+    {
+      "id": "991112",
+      "title": "Logitech G Pro X Superlight 2c Lightspeed Gaming Mouse (White) $99 Delivered @ Logitechshop via Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/991112",
+      "published": "2026-12-30T06:31:16Z",
+      "merchant": "Logitechshop via Amazon AU",
+      "category": "Computing",
+      "description": "Not as good as the Ebay one Free delivery shows 8-11 Jan for Melbourne"
+    },
+    {
+      "id": "991111",
+      "title": "[Refurbished] Dell Precision 5560 i7 32GB 1TB $615.60, MacBook Pro 16 32GB $728.10 & More + Delivery @ Smart Tech Laptops",
+      "url": "https://www.ozbargain.com.au/node/991111",
+      "published": "2026-12-30T06:29:04Z",
+      "merchant": "Smart Tech Laptops",
+      "category": "Computing",
+      "description": "Use code OZBNY10 at checkout for 10% off (up to $150 off) the six laptops below until 31 January 2027. One coupon per order (cannot be combined with other codes). All laptops below are refurbished, …"
+    },
+    {
+      "id": "991109",
+      "title": "Lenovo L24-4E 23.8\" FHD 100Hz Mainstream Monitor Raven Black 68C2KAC1AU $99 (Was $179) Delivered @ Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/991109",
+      "published": "2026-12-30T06:25:45Z",
+      "merchant": "Amazon AU",
+      "category": "Computing",
+      "description": "Amazon had this at $118 on 16 Dec, so $99 is a decent little drop. Wouldn't read too much into the $179 was price, that's just their own claim."
+    },
+    {
+      "id": "991108",
+      "title": "Lenovo L27-4e 27' FHD 100Hz Mainstream Monitor Raven Black $127 (RRP $229) Delivered @ Amazon AU",
+      "url": "https://www.ozbargain.com.au/node/991108",
+      "published": "2026-12-30T06:25:40Z",
+      "merchant": "Amazon AU",
+      "category": "Computing",
+      "description": "Just spotted this for $127 after I paid $149 a few months back. Using it now is a good monitor Features: 27-Inch FHD display with IPS panel 99 Percent sRGB color space coverage and …"
+    },
+    {
       "id": "991107",
-      "title": "Samsung Galaxy S26 Ultra 256GB for $1404.90 Delivered @ Samsung NAB Goodies",
+      "title": "Samsung Galaxy S26 Ultra 256GB for $1,404.90 Delivered @ Samsung NAB Goodies",
       "url": "https://www.ozbargain.com.au/node/991107",
       "published": "2026-12-30T06:21:19Z",
       "merchant": "Samsung NAB Goodies",
@@ -49,10 +112,10 @@
     },
     {
       "id": "991101",
-      "title": "Boost Mobile $300 Prepaid SIM Card Starter Pack $238 @Cellpoint ($226.10 Price Beat @Officeworks)",
+      "title": "Boost Mobile $300 Prepaid SIM Card Starter Pack $238 @ Cellpoint ($226.10 Price Beat @ Officeworks)",
       "url": "https://www.ozbargain.com.au/node/991101",
       "published": "2026-12-30T05:53:19Z",
-      "merchant": "",
+      "merchant": "Officeworks)",
       "category": "Mobile",
       "description": "Found Boost starter pack on sales at Cellpoint. Got it for $226.10 after price beat at Officeworks (walk-in), easy and quick transaction. Sim card expiry is 05 May 2028. Not sure when the sales at …"
     },
@@ -197,7 +260,7 @@
       "url": "https://www.ozbargain.com.au/node/991073",
       "published": "2026-12-30T01:33:08Z",
       "merchant": "ChoEsim",
-      "category": "Travel",
+      "category": "Mobile",
       "description": "Hi all, ChoEsim here again, a small travel eSIM shop based in Hanoi. This one is for anyone flying to China or Vietnam for Lunar New Year (6 February). You can buy now and use it later: these plans …"
     },
     {
