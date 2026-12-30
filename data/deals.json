@@ -1,7 +1,52 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2026-12-30T00:24:47.079943Z",
+  "updatedAt": "2026-12-30T01:32:09.599141Z",
   "items": [
+    {
+      "id": "991071",
+      "title": "[NT] Mini Golf $9.90 + $5 Extra for Packet of Smith's Chips and a Zooper Dooper @Palmerston Golf & Country Club",
+      "url": "https://www.ozbargain.com.au/node/991071",
+      "published": "2026-12-30T01:28:19Z",
+      "merchant": "",
+      "category": "Entertainment",
+      "description": "SCHOOL HOLIDAY MINI GOLF SPECIAL! ⛳ Keep the kids entertained these school holidays with a round of mini golf at Palmerston Mini Golf! Children can enjoy $9.90 Green Fees EVERY DAY of the school …"
+    },
+    {
+      "id": "991070",
+      "title": "Lenovo LOQ 15.6\" Core i5 16/512GB 5060 Gaming Laptop $1597 + Delivery ($0 to Metro/ OnePass/ C&C) @ Officeworks",
+      "url": "https://www.ozbargain.com.au/node/991070",
+      "published": "2026-12-30T01:07:32Z",
+      "merchant": "Officeworks",
+      "category": "Computing",
+      "description": "Haven't seen many deals on 5060 gaming laptops. Good brand, decent specs, good retailer. Sub $1600 price tag"
+    },
+    {
+      "id": "991069",
+      "title": "60% off Home Décor, Bookends, Sculptures & Gifts + Delivery ($0 with $149 Order) @ White Moose",
+      "url": "https://www.ozbargain.com.au/node/991069",
+      "published": "2026-12-30T00:43:02Z",
+      "merchant": "White Moose",
+      "category": "Home & Garden",
+      "description": "60% OFF | OZBARGAIN EXCLUSIVE | 24 HOURS ONLY We're saying goodbye to 2026 with an exclusive offer for the OzBargain community. Shop where the interior designers come to style. Enjoy 60% off …"
+    },
+    {
+      "id": "991068",
+      "title": "Greens Gingerbread Cookie Kit $1.50 @ Coles",
+      "url": "https://www.ozbargain.com.au/node/991068",
+      "published": "2026-12-30T00:39:28Z",
+      "merchant": "Coles",
+      "category": "Groceries",
+      "description": "Found in store at Coles Greenacre. Plenty of stock. Likely at other stores. Dates are till September 2027"
+    },
+    {
+      "id": "991067",
+      "title": "Ride On UTV 4WD 24V $187.50 C&C from Limited Stores Only @ Supercheap Auto",
+      "url": "https://www.ozbargain.com.au/node/991067",
+      "published": "2026-12-30T00:26:31Z",
+      "merchant": "Supercheap Auto",
+      "category": "Toys & Kids",
+      "description": "Part of the Spend $250 & Save 25% promotion (https://www.ozbargain.com.au/node/991019). Limited locations, pickup only. Not sure if online only. The listing details are sparse but it has 4 …"
+    },
     {
       "id": "991066",
       "title": "[VIC] Ruby Grapefruit Trees in Pot $25 (Was $43.02) @ Bunnings Box Hill",
@@ -13,7 +58,7 @@
     },
     {
       "id": "991063",
-      "title": "Inflatable Light Up Santa $10 (RRP $40), Bricks Ocean Life Advent Calendar $5 (RRP $15) + Delivery ($0 C&C/ in-Store) @ BCF",
+      "title": "Inflatable Light Up Santa $10 (RRP $40), Bricks Ocean Life Advent Calendar $5 (RRP $15) + Delivery ($0 C&C/In-Store) @ BCF",
       "url": "https://www.ozbargain.com.au/node/991063",
       "published": "2026-12-29T23:47:41Z",
       "merchant": "BCF",
@@ -58,16 +103,16 @@
     },
     {
       "id": "991058",
-      "title": "Amazon & CommBank Yello Joy Pass Free Movie",
+      "title": "[CommBank Yello] Joy Pass Free Movie After Watching 7 Hours Prime Video (Activation Required) @ Amazon",
       "url": "https://www.ozbargain.com.au/node/991058",
       "published": "2026-12-29T23:11:54Z",
-      "merchant": "",
+      "merchant": "Amazon",
       "category": "Entertainment",
       "description": "I jumped onto Amazon this morning and saw a Commbank JoyPass ad, it states if you are a Commbank member and Amazon you can earn a free Movie by watching 7 hours of PRIME and all you had to do is …"
     },
     {
       "id": "991055",
-      "title": "Husqvarna 120 Mark II Chainsaw $264, 130 Chainsaw $403 + Delivery @ Hampton Mower Centre",
+      "title": "Husqvarna 120 Mark II Chainsaw $264, 130 Chainsaw $403 + Delivery ($0 VIC C&C) @ Hampton Mower Centre",
       "url": "https://www.ozbargain.com.au/node/991055",
       "published": "2026-12-29T22:38:59Z",
       "merchant": "Hampton Mower Centre",
@@ -157,7 +202,7 @@
     },
     {
       "id": "991042",
-      "title": "Dungeon Crawler Carl (Book 1) Kindle $1.49, Audible $3.69 @ Amazon AU",
+      "title": "[eBook] Dungeon Crawler Carl (Book 1) Kindle $1.49, Audible $3.69 @ Amazon AU",
       "url": "https://www.ozbargain.com.au/node/991042",
       "published": "2026-12-29T13:45:55Z",
       "merchant": "Amazon AU",
@@ -202,7 +247,7 @@
     },
     {
       "id": "991037",
-      "title": "Castrol GTX 10W-40 Semi Synthetic Petrol Engine Oil 5L $24.99 + Delivery ($0 C&C/In-Store) @ Autobarn",
+      "title": "Castrol GTX 10W-40 Semi Synthetic Petrol Engine Oil 5L $24.99 (Member Price) + Delivery ($0 C&C/in-Store) @ Autobarn",
       "url": "https://www.ozbargain.com.au/node/991037",
       "published": "2026-12-29T12:20:03Z",
       "merchant": "Autobarn",
