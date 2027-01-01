@@ -1,7 +1,52 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2027-01-01T07:13:44.649943Z",
+  "updatedAt": "2027-01-01T09:26:32.187826Z",
   "items": [
+    {
+      "id": "991315",
+      "title": "ASUS ROG Strix OLED XG27AQWMG 27\" 1440p 280Hz 0.03ms Gaming Monitor $699 (Was $1199) + Delivery ($0 C&C/ in-Store) @ Centre Com",
+      "url": "https://www.ozbargain.com.au/node/991315",
+      "published": "2027-01-01T08:49:03Z",
+      "merchant": "Centre Com",
+      "category": "Computing",
+      "description": "Oled go brrr. Finally back in stock but at 699 instead of 599. Still a pretty good deal for this level of monitor."
+    },
+    {
+      "id": "991314",
+      "title": "HUAWEI Watch G6 46mm Smart Watch Grey US$138.82 (~A$214.69) with PayPal Pay Later AU Stock Delivered @ Lumixar Store AliExpress",
+      "url": "https://www.ozbargain.com.au/node/991314",
+      "published": "2027-01-01T08:48:56Z",
+      "merchant": "Lumixar Store AliExpress",
+      "category": "Electrical & Electronics",
+      "description": "Excellent price on this Huawei smart watch and beating the August Amazon/JB deal by a good amount. The colour grey is cheapest followed by green and black. This ships locally for faster delivery and …"
+    },
+    {
+      "id": "991313",
+      "title": "Nothing Ear (a) Wireless Buds - White US$39.32 (~A$60.81) AU Stock Delivered @ QualiTech Store AliExpress",
+      "url": "https://www.ozbargain.com.au/node/991313",
+      "published": "2027-01-01T08:22:59Z",
+      "merchant": "QualiTech Store AliExpress",
+      "category": "Electrical & Electronics",
+      "description": "Back with these previously popular earphones at a new all time low price for the colour white. This is shipping from Australia for faster delivery and stacks with 25% cashback at TopCashback. The …"
+    },
+    {
+      "id": "991311",
+      "title": "Philips 2000 Series 6.2 Litre XL Airfryer $69 with Price Check ($64 with Pay Less) + Delivery ($0 C&C) @ The Good Guys",
+      "url": "https://www.ozbargain.com.au/node/991311",
+      "published": "2027-01-01T07:39:47Z",
+      "merchant": "The Good Guys",
+      "category": "Electrical & Electronics",
+      "description": "Further price-drop from the previous deal, most likely to compete with the MYER Deal Key Features Air fryer with 6.2 Litre capacity, 800g Fries capacity Variable temperature ranges up …"
+    },
+    {
+      "id": "991306",
+      "title": "Samsung 9kg Smart Heat Pump Dryer DV90T6440LB $961 Delivered @ Appliances Online",
+      "url": "https://www.ozbargain.com.au/node/991306",
+      "published": "2027-01-01T07:14:34Z",
+      "merchant": "Appliances Online",
+      "category": "Electrical & Electronics",
+      "description": "Good price on a 9kg heat pump dryer with a 9 star energy rating. The Good Guys have the same model at $1,194 today. The last deal posted here for this model was $999 at Costco with a membership, in …"
+    },
     {
       "id": "991304",
       "title": "10% off TCN Restaurant, Pamper, Cinema, Deluxe, Google Play & Holiday & Hotel Gift Cards (In-Store Only) @ Woolworths",
@@ -58,7 +103,7 @@
     },
     {
       "id": "991294",
-      "title": "[PC, Steam] 70% off - Kingdom Come: Deliverance II $26.98 (Was $89.95) @ Steam",
+      "title": "[PC, Steam] Kingdom Come: Deliverance II $26.98 (Was $89.95) @ Steam",
       "url": "https://www.ozbargain.com.au/node/991294",
       "published": "2027-01-01T03:32:14Z",
       "merchant": "Steam",
@@ -85,7 +130,7 @@
     },
     {
       "id": "991287",
-      "title": "Wurkkos H25S USB-C Rechargeable Headlamp, 2× SST40 LEDs, 1200 Lumens A$21.50 + Shipping A$6.13 @ Wurkkos",
+      "title": "Wurkkos H25S USB-C Rechargeable Headlamp, 2× SST40 LEDs, 1200 Lumens A$21.50 + A$6.13 Shipping @ Wurkkos",
       "url": "https://www.ozbargain.com.au/node/991287",
       "published": "2027-01-01T03:07:50Z",
       "merchant": "Wurkkos",
@@ -112,7 +157,7 @@
     },
     {
       "id": "991280",
-      "title": "Peak Design Slide - Coyote $77.94 + Delivery ($0 C&C) @ digiDirect",
+      "title": "Peak Design Slide Camera Strap - Coyote $77.94 + Delivery ($0 C&C) @ digiDirect",
       "url": "https://www.ozbargain.com.au/node/991280",
       "published": "2027-01-01T02:11:08Z",
       "merchant": "digiDirect",
@@ -130,7 +175,7 @@
     },
     {
       "id": "991278",
-      "title": "TP-Link Tapo P110 Mini Energy Monitoring Smart Plug $18.90 + Delivery (C&C/In-Store) @ Bunnings",
+      "title": "TP-Link Tapo P110 Mini Energy Monitoring Smart Plug $18.90 + Delivery (C&C/In-Store/OnePass) @ Bunnings",
       "url": "https://www.ozbargain.com.au/node/991278",
       "published": "2027-01-01T01:34:44Z",
       "merchant": "Bunnings",
@@ -148,10 +193,10 @@
     },
     {
       "id": "991276",
-      "title": "Philips 2000 Series 6.2 Litre XL Airfryer $78 + Delivery ($0 C&C) @ Myer",
+      "title": "Philips 2000 Series 6.2 Litre XL Airfryer $79 + Delivery ($0 C&C) @ MYER",
       "url": "https://www.ozbargain.com.au/node/991276",
       "published": "2027-01-01T00:54:18Z",
-      "merchant": "Myer",
+      "merchant": "MYER",
       "category": "Electrical & Electronics",
       "description": "Looks like war is on for this particular Air Fryer. Myer is actually listing this one cheaper than the smaller variant."
     },
