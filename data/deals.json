@@ -1,7 +1,43 @@
 {
   "source": "https://www.ozbargain.com.au/deals/feed",
-  "updatedAt": "2027-01-02T10:24:09.416488Z",
+  "updatedAt": "2027-01-02T11:24:03.960349Z",
   "items": [
+    {
+      "id": "991420",
+      "title": "Logitech G733 LIGHTSPEED Wireless Gaming Headset Black $99 Delivered @ Costco",
+      "url": "https://www.ozbargain.com.au/node/991420",
+      "published": "2027-01-02T11:06:43Z",
+      "merchant": "Costco",
+      "category": "Computing",
+      "description": "Solid price for an older gen model. Light and comfy, decent wireless headset. Cheapest I've seen it drop down to."
+    },
+    {
+      "id": "991418",
+      "title": "Shenzhen Airlines to Osaka, Japan: Melbourne from $691, Sydney from $926 Return (Jan–Jun 2027) @ Beat That Flight",
+      "url": "https://www.ozbargain.com.au/node/991418",
+      "published": "2027-01-02T10:49:48Z",
+      "merchant": "Beat That Flight",
+      "category": "Travel",
+      "description": "Melbourne to Osaka on Shenzhen Airlines are under $700 return. The cheapest is $691 return from 24 Jan to 22 Mar. For a shorter trip from Sydney, $926 return gets you six nights from 9 to 15 May or …"
+    },
+    {
+      "id": "991416",
+      "title": "Kolink Unity Solar ARGB Mesh Case White $39 + Delivery ($0 VIC C&C) @ PC Case Gear",
+      "url": "https://www.ozbargain.com.au/node/991416",
+      "published": "2027-01-02T10:38:08Z",
+      "merchant": "PC Case Gear",
+      "category": "Computing",
+      "description": "(Special Price! Reduced to clear) The Kolink Unity Solar ARGB Mesh Case features a tempered glass side panel, ultra-fine performance mesh front panel for ample airflow and dust filtration, supports …"
+    },
+    {
+      "id": "991414",
+      "title": "Trilogy Dry Adult Cat Food 5kg $74.99 (RRP $124.99) + Del @ PeekAPaw",
+      "url": "https://www.ozbargain.com.au/node/991414",
+      "published": "2027-01-02T10:30:24Z",
+      "merchant": "PeekAPaw",
+      "category": "Pets",
+      "description": "Before you asked “Is this even a deal?” - this is premium pet food. The most notable ingredient is freeze dried NZ lamb. Minimum 38% protein. You can use this as a topper for wet food or mix in …"
+    },
     {
       "id": "991413",
       "title": "Glorious GHS Eternal RGB Wired Gaming Headset $20, RIG 600 PRO HS Wireless Headset $50 + Delivery ($0 NSW C&C) @ Mwave",
@@ -22,10 +58,10 @@
     },
     {
       "id": "991411",
-      "title": "Kmart Nationwide, Huge Markdowns on Christmas Trees $59rrp - to $6.5 and Ambient",
+      "title": "Christmas Trees $6.50 (Was $59) & Apparel Clearance (In-Store) @ Kmart",
       "url": "https://www.ozbargain.com.au/node/991411",
       "published": "2027-01-02T10:04:35Z",
-      "merchant": "",
+      "merchant": "Kmart",
       "category": "Other",
       "description": "Huge Kmart Christmas Clearance! 🎄 Massive markdowns on Christmas trees and apparel at Kmart! Items originally priced around $50–$60 now reduced to just $5–$6. Absolute bargains if you’re …"
     },
@@ -40,16 +76,16 @@
     },
     {
       "id": "991408",
-      "title": "Save $240 over 12 Months ($20 off) on All Dodo nbn Plans @ Dodo",
+      "title": "nbn 25/10 $53.99/M, 100/20 or 500/50 $72.99/M, 750/50 $79.99/M, 1000/100 $89.99/M for 12 Months (New Customers) @ Dodo",
       "url": "https://www.ozbargain.com.au/node/991408",
       "published": "2027-01-02T09:32:31Z",
       "merchant": "Dodo",
       "category": "Internet",
-      "description": "$20/mth off on all NBN plans for the first 12 months."
+      "description": "$20/mth off on all NBN plans for the first 12 months. New nbn customers only, on nbn25 and above. Offer ends 23 February 2027, unless extended. Plan price may change. Prices per month for the first …"
     },
     {
       "id": "991406",
-      "title": "Salomon S/LAB Spectur Running Shoes @ Salomon Australia",
+      "title": "Salomon S/LAB Spectur Running Shoes $175 + Delivery ($0 with S/PLUS Membership) @ Salomon Australia",
       "url": "https://www.ozbargain.com.au/node/991406",
       "published": "2027-01-02T09:31:58Z",
       "merchant": "Salomon Australia",
@@ -76,7 +112,7 @@
     },
     {
       "id": "991398",
-      "title": "Victorinox 4 Combo: 18cm Filleting Knife, 11cm Tomato Knife, Peeler and 10cm Paring Knife $59 Delivered ($0 WA C&C) @ Mr Bargain",
+      "title": "Victorinox 4-Piece Combo: 18cm Filleting, 11cm Tomato, 10cm Paring Knives + Peeler $59 Delivered ($0 C&C) @ Mr Bargain",
       "url": "https://www.ozbargain.com.au/node/991398",
       "published": "2027-01-02T08:26:28Z",
       "merchant": "Mr Bargain",
@@ -103,10 +139,10 @@
     },
     {
       "id": "991393",
-      "title": "Topping DX3 Pro+ Headphone DAC AMP $239 Delivered @ SHENZHENAUDIO AU STORE Amazon",
+      "title": "Topping DX3 Pro+ Headphone DAC AMP $239 Delivered @ SHENZHENAUDIO AU STORE Amazon AU",
       "url": "https://www.ozbargain.com.au/node/991393",
       "published": "2027-01-02T07:26:57Z",
-      "merchant": "SHENZHENAUDIO AU STORE Amazon",
+      "merchant": "SHENZHENAUDIO AU STORE Amazon AU",
       "category": "Electrical & Electronics",
       "description": "Got an alert from the camels. Looks to be a good price. I could get an extra $10 off by using Mastercard. Silver is also available but there is a delay on dispatch and it looks like it'll take …"
     },
@@ -130,7 +166,7 @@
     },
     {
       "id": "991389",
-      "title": "Samsonite Lite Geo Backpack $89 (50% off) @ Strand",
+      "title": "Samsonite Lite Geo Backpack $89 (Was $185) + Delivery @ Strand",
       "url": "https://www.ozbargain.com.au/node/991389",
       "published": "2027-01-02T06:50:58Z",
       "merchant": "Strand",
@@ -229,7 +265,7 @@
     },
     {
       "id": "991367",
-      "title": "[iOS] Free: Kepto+ Lifetime Unlock (Was $14.99) - Receipt & Warranty Tracker @ Kepto",
+      "title": "[iOS, Android] Free: Kepto+ Lifetime Unlock (Was $14.99) - Receipt & Warranty Tracker @ Kepto",
       "url": "https://www.ozbargain.com.au/node/991367",
       "published": "2027-01-02T02:27:57Z",
       "merchant": "Kepto",
